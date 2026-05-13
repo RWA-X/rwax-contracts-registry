@@ -1,0 +1,65 @@
+{
+  "network": "op-sepolia",
+  "chainId": 11155420,
+  "environment": "op-sepolia",
+  "deployer": "0x695Ec089890fEe3d2dbf35403C12AAfC98CA06fe",
+  "deployedAt": "2025-12-12T00:00:00.000Z",
+  "contracts": {
+    "AccessHub": {
+      "address": "0x97F131ac52f46220Bf0C5dB9aECbd3233172CaEB",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "ConfigHub V2 migration"
+    },
+    "ConfigHub": {
+      "address": "0x40CA00A46B9D5e59c4B95979b194ffEf3e947754",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "V2 – simplified SystemParams"
+    },
+    "UserRegistry": {
+      "address": "0x27c6b1A4dbC471AAd6694939967f3a5708Fe63C6",
+      "implementation": "0x8DE003E57232A47C2698729694870C9634C8f9FF",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.1.0",
+      "deployedAt": "2025-12-15T13:51:46.000Z",
+      "txHash": "0xe4c7173ed7797a0b5e701393916d6f95653eadc05c6b04a6a85af66c702879c8",
+      "notes": "Added countryCode to approveKYC"
+    },
+    "Treasury": {
+      "address": "0x87ce1398716bB035afB083AfB6f424C300833D79",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    },
+    "TradeContract": {
+      "address": "0x21A0bD8D2C626813d77197Af0d0DB81aAe7d9CE8",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "Upgraded 2025-12-12"
+    },
+    "RedemptionManager": {
+      "address": "0xc4897A87e86834ccf01a46843b69DA79a45F76B9",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    },
+    "PropertyTokenFactory": {
+      "address": "0x530EE921B3085Ae753E32b9e1Cb76f6B2c117559",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "Upgraded 2025-12-12"
+    },
+    "RentCustodyContract": {
+      "address": "0x65386C975021A2947200E10ca0d4095eD9F4Cc62",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    }
+  }
+}

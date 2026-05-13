@@ -1,0 +1,102 @@
+{
+  "network": "bsc-testnet",
+  "chainId": 97,
+  "environment": "bsc-testnet",
+  "deployer": "0xB9B8f8De7A18A818D40E7E86EC74A1e717fE5f07",
+  "deployedAt": "2026-03-12T00:00:00.000Z",
+  "contracts": {
+    "MockUSDC": {
+      "address": "0x141fdE517bF31f014b4ef81DB26C8E5728dF5EAB",
+      "proxy": false,
+      "version": "1.0.0",
+      "notes": "Test payment token"
+    },
+    "AccessHub": {
+      "address": "",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "Address TBD – fill via CI sync-deployments"
+    },
+    "ConfigHub": {
+      "address": "",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    },
+    "UserRegistry": {
+      "address": "",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.1.0"
+    },
+    "ComplianceRegistry": {
+      "address": "",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "1.0.0"
+    },
+    "ClaimRegistry": {
+      "address": "",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "1.0.0"
+    },
+    "Treasury": {
+      "address": "",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    },
+    "RedemptionManager": {
+      "address": "",
+      "implementation": "0x495fA91e09E75943757EAE42ccEEb2Ac00F71007",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "New proxy cut over 2026-03-20; impl upgraded 2026-03-21"
+    },
+    "RedemptionStrategy": {
+      "address": "",
+      "implementation": "0x89F76AAC44fC5F6B3E29EA66eFdD5B3Be9505f30",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    },
+    "TradeContract": {
+      "address": "",
+      "implementation": "0x9ECf41C4d79EA78dea3CBa2Ca5486DE77bD8d5F5",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "Implementation upgraded 2026-03-21"
+    },
+    "PropertyToken": {
+      "address": "",
+      "implementation": "0x63C7c6f3579268519A8EddBd0077c85bB00977B3",
+      "proxy": false,
+      "version": "2.0.0",
+      "notes": "Implementation template only (factory deploys clones)"
+    },
+    "PropertyTokenFactory": {
+      "address": "",
+      "implementation": "0x138435A1514984F5fAD2C406336d3848952A629c",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0",
+      "notes": "BscCompat variant; upgraded 2026-03-21"
+    },
+    "RentCustodyContract": {
+      "address": "",
+      "implementation": "0x9b292109F7FB33Ca33503A1e90cd0049c590c75e",
+      "proxy": true,
+      "proxyType": "uups",
+      "version": "2.0.0"
+    },
+    "RwaTimelockController": {
+      "address": "",
+      "proxy": false,
+      "version": "1.0.0"
+    }
+  }
+}
