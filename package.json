@@ -18,7 +18,10 @@
     "dist",
     "src/abi",
     "src/deployments",
-    "src/metadata"
+    "src/metadata",
+    "src/helpers",
+    "src/types",
+    "src/index.ts"
   ],
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts --clean",
