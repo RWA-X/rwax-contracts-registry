@@ -13,6 +13,8 @@ package.json
   "@rwax/contracts": "github:RWA-X/rwax-contracts-registry#v1.0.0"
 }
 ```
+<img width="2648" height="710" alt="image" src="https://github.com/user-attachments/assets/6996087c-ee6b-4be8-af98-6a360dbb2fee" />
+
 
 ```bash
 npm install
