@@ -1,14 +1,16 @@
 node_modules/
-dist/
 .env
 .env.*
 *.log
 
-# Build artefacts
-dist/
 
 # Snapshots are tracked but exclude large node artefacts inside them
 snapshots/**/node_modules/
 
 # macOS
 .DS_Store
+.pnpm-store
+dist/*
+!dist/index.js
+!dist/index.mjs
+!dist/index.d.ts
