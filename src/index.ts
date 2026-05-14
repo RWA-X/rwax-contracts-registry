@@ -49,6 +49,5 @@ export { default as TradeContractAbi } from './abi/TradeContract.json';
 export { default as PropertyTokenAbi } from './abi/PropertyToken.json';
 export { default as PropertyTokenFactoryAbi } from './abi/PropertyTokenFactory.json';
 export { default as RentCustodyContractAbi } from './abi/RentCustodyContract.json';
-export { default as RwaTimelockControllerAbi } from './abi/RwaTimelockController.json';
 export { default as MockUSDCAbi } from './abi/MockUSDC.json';
 export { default as MockUSDTAbi } from './abi/MockUSDT.json';

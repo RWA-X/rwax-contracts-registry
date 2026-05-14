@@ -6,6 +6,12 @@
       "description": "OP Mainnet – real assets, real funds",
       "chains": [10]
     },
+    "op-mainnet": {
+      "description": "OP Mainnet – MockUSDT test deployment (chainId 10)",
+      "chains": [
+        10
+      ]
+    },
     "staging": {
       "description": "Staging environment (pre-production)",
       "chains": []
