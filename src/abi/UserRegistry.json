@@ -2,7 +2,7 @@
   "contractName": "UserRegistry",
   "version": "0.0.0",
   "exportedFrom": "7113aba",
-  "exportedAt": "2026-05-14T06:49:22Z",
+  "exportedAt": "2026-05-14T07:07:18Z",
   "abi": [
     {
       "type": "constructor",
