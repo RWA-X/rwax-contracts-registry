@@ -38,8 +38,8 @@ jobs:
 
       - name: Install dependencies
         run: |
+          pnpm config set ignore-scripts false
           pnpm install --frozen-lockfile
-          pnpm rebuild esbuild
       
 
       - name: Build
