@@ -7,10 +7,15 @@
 
 ## Installation
 
+package.json
+```json
+"dependencies": {
+  "@rwax/contracts": "github:RWA-X/rwax-contracts-registry#v1.0.0"
+}
+```
+
 ```bash
-npm install @rwax/contracts
-# or
-pnpm add @rwax/contracts
+npm install
 ```
 
 ---
