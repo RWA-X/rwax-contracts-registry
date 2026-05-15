@@ -231,7 +231,13 @@ var require__2 = __commonJS({
           proxy: false,
           notes: "Mock USDT used as payment token for this deployment"
         }
-      }
+      },
+      nativeCurrency: {
+        symbol: "ETH",
+        name: "Ether",
+        decimals: 18
+      },
+      paymentTokens: "USDT"
     };
   }
 });
@@ -243,7 +249,7 @@ var require_AccessHub = __commonJS({
       contractName: "AccessHub",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -840,7 +846,7 @@ var require_ClaimRegistry = __commonJS({
       contractName: "ClaimRegistry",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -1627,7 +1633,7 @@ var require_ComplianceRegistry = __commonJS({
       contractName: "ComplianceRegistry",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -2632,7 +2638,7 @@ var require_ConfigHub = __commonJS({
       contractName: "ConfigHub",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -3908,7 +3914,7 @@ var require_MockUSDC = __commonJS({
       contractName: "MockUSDC",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -4502,7 +4508,7 @@ var require_MockUSDT = __commonJS({
       contractName: "MockUSDT",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -4945,7 +4951,7 @@ var require_PropertyToken = __commonJS({
       contractName: "PropertyToken",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -7177,7 +7183,7 @@ var require_PropertyTokenFactory = __commonJS({
       contractName: "PropertyTokenFactory",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -9008,7 +9014,7 @@ var require_RedemptionManager = __commonJS({
       contractName: "RedemptionManager",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -12615,7 +12621,7 @@ var require_RedemptionStrategy = __commonJS({
       contractName: "RedemptionStrategy",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -13549,7 +13555,7 @@ var require_RentCustodyContract = __commonJS({
       contractName: "RentCustodyContract",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -15386,7 +15392,7 @@ var require_TradeContract = __commonJS({
       contractName: "TradeContract",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -18050,7 +18056,7 @@ var require_Treasury = __commonJS({
       contractName: "Treasury",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",
@@ -19695,7 +19701,7 @@ var require_UserRegistry = __commonJS({
       contractName: "UserRegistry",
       version: "0.0.0",
       exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:50:17Z",
+      exportedAt: "2026-05-15T06:54:24Z",
       abi: [
         {
           type: "constructor",

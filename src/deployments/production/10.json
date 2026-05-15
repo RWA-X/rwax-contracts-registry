@@ -1,95 +1,101 @@
 {
-    "network": "op-mainnet",
-    "chainId": 10,
-    "environment": "production",
-    "deployer": "",
-    "deployedAt": "2026-03-30T00:00:00Z",
-    "gitCommit": "7113aba",
-    "notes": "OP Mainnet MockUSDT test deployment — verified 2026-03-30",
-    "contracts": {
-        "AccessHub": {
-            "address": "0x0DE05440f2bb6e97d185c522BD2E705b8Bb45eB3",
-            "implementation": "0xd1e2d629501d1D53FEfACAA1A619cFc87784fF7F",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "ConfigHub": {
-            "address": "0x245438947B80fD66430735578356015e71062585",
-            "implementation": "0x5fC961ba771e267990Bf75C38Fbf166599a58262",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "UserRegistry": {
-            "address": "0xd6ECAa61C371C75E88CD6Fd8EE6946Fe81832B6D",
-            "implementation": "0x156e824256922CCb133F04d3354339254A6Ae5D8",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "ComplianceRegistry": {
-            "address": "0x54E678DD50Af362E21292358791F53Ea357CACcf",
-            "implementation": "0xdF51Bd2B4De7FF4B2EB5b0Fe3C004E3ff0b796Bf",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "ClaimRegistry": {
-            "address": "0x20ecad8e398b2F624D34ADBf8951a38BDeb64ff9",
-            "implementation": "0x1c7EB58330d841Dbc12CB16aB26Fa1A0464ea361",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "Treasury": {
-            "address": "0xc577b90786F299Db5B979e78B55822F8176addA0",
-            "implementation": "0xbdCF003E55e6021C3a4353db86ed839231672FCB",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "RedemptionManager": {
-            "address": "0x5a62328FFB51492a25C2Bd9173a794fC9ADA4538",
-            "implementation": "0x46070497985B909E9A3792eFFd1dee73a8eDf8F4",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "RedemptionStrategy": {
-            "address": "0xB318BdC0ccDA2B0d00B4B66cB14cB43527d85C64",
-            "implementation": "0x8600103f3A4Bc4095760e921B269c36AA3E3F80e",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "TradeContract": {
-            "address": "0xBB44c2c0673973D0C1E5bE945a6aC511f990d5bc",
-            "implementation": "0xd10a1FCa90312C5A78529EE56713a109E34c63e0",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "PropertyToken": {
-            "address": "0x0deB37f6370c4C503BE8a15c1dbfe7AdE4B50F65",
-            "proxy": false
-        },
-        "PropertyCodeGenerator": {
-            "address": "0x1eC70EBdf243F0Ca008508ce01E0ea35eE9d6C11",
-            "proxy": false,
-            "notes": "Library contract"
-        },
-        "PropertyTokenFactory": {
-            "address": "0xd09290f599Ee74ab3914D496cD2c70eea3f51790",
-            "implementation": "0xDaEf2B80AF0FeF9251c0e2E3E8460bD20c654962",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "RentCustodyContract": {
-            "address": "0x6427cFdf05118E271C0574783b578A937C69Bc9F",
-            "implementation": "0x21333c955fD4485E8BF4481F4980403C7C0Ba541",
-            "proxy": true,
-            "proxyType": "uups"
-        },
-        "RwaTimelockController": {
-            "address": "0xef631416D5f3931478BD0805283B0F984bC11968",
-            "proxy": false
-        },
-        "MockUSDT": {
-            "address": "0xaC2C5c54Cb15B793111440D3fE6Dbf4A7431eF85",
-            "proxy": false,
-            "notes": "Mock USDT used as payment token for this deployment"
-        }
+  "network": "op-mainnet",
+  "chainId": 10,
+  "environment": "production",
+  "deployer": "",
+  "deployedAt": "2026-03-30T00:00:00Z",
+  "gitCommit": "7113aba",
+  "notes": "OP Mainnet MockUSDT test deployment — verified 2026-03-30",
+  "contracts": {
+    "AccessHub": {
+      "address": "0x0DE05440f2bb6e97d185c522BD2E705b8Bb45eB3",
+      "implementation": "0xd1e2d629501d1D53FEfACAA1A619cFc87784fF7F",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "ConfigHub": {
+      "address": "0x245438947B80fD66430735578356015e71062585",
+      "implementation": "0x5fC961ba771e267990Bf75C38Fbf166599a58262",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "UserRegistry": {
+      "address": "0xd6ECAa61C371C75E88CD6Fd8EE6946Fe81832B6D",
+      "implementation": "0x156e824256922CCb133F04d3354339254A6Ae5D8",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "ComplianceRegistry": {
+      "address": "0x54E678DD50Af362E21292358791F53Ea357CACcf",
+      "implementation": "0xdF51Bd2B4De7FF4B2EB5b0Fe3C004E3ff0b796Bf",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "ClaimRegistry": {
+      "address": "0x20ecad8e398b2F624D34ADBf8951a38BDeb64ff9",
+      "implementation": "0x1c7EB58330d841Dbc12CB16aB26Fa1A0464ea361",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "Treasury": {
+      "address": "0xc577b90786F299Db5B979e78B55822F8176addA0",
+      "implementation": "0xbdCF003E55e6021C3a4353db86ed839231672FCB",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "RedemptionManager": {
+      "address": "0x5a62328FFB51492a25C2Bd9173a794fC9ADA4538",
+      "implementation": "0x46070497985B909E9A3792eFFd1dee73a8eDf8F4",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "RedemptionStrategy": {
+      "address": "0xB318BdC0ccDA2B0d00B4B66cB14cB43527d85C64",
+      "implementation": "0x8600103f3A4Bc4095760e921B269c36AA3E3F80e",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "TradeContract": {
+      "address": "0xBB44c2c0673973D0C1E5bE945a6aC511f990d5bc",
+      "implementation": "0xd10a1FCa90312C5A78529EE56713a109E34c63e0",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "PropertyToken": {
+      "address": "0x0deB37f6370c4C503BE8a15c1dbfe7AdE4B50F65",
+      "proxy": false
+    },
+    "PropertyCodeGenerator": {
+      "address": "0x1eC70EBdf243F0Ca008508ce01E0ea35eE9d6C11",
+      "proxy": false,
+      "notes": "Library contract"
+    },
+    "PropertyTokenFactory": {
+      "address": "0xd09290f599Ee74ab3914D496cD2c70eea3f51790",
+      "implementation": "0xDaEf2B80AF0FeF9251c0e2E3E8460bD20c654962",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "RentCustodyContract": {
+      "address": "0x6427cFdf05118E271C0574783b578A937C69Bc9F",
+      "implementation": "0x21333c955fD4485E8BF4481F4980403C7C0Ba541",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "RwaTimelockController": {
+      "address": "0xef631416D5f3931478BD0805283B0F984bC11968",
+      "proxy": false
+    },
+    "MockUSDT": {
+      "address": "0xaC2C5c54Cb15B793111440D3fE6Dbf4A7431eF85",
+      "proxy": false,
+      "notes": "Mock USDT used as payment token for this deployment"
     }
+  },
+  "nativeCurrency": {
+    "symbol": "ETH",
+    "name": "Ether",
+    "decimals": 18
+  },
+  "paymentTokens": "USDT"
 }
