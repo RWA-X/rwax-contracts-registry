@@ -1,8 +1,8 @@
 {
   "contractName": "ComplianceRegistry",
   "version": "0.0.0",
-  "exportedFrom": "ff20ed7",
-  "exportedAt": "2026-05-15T06:20:22Z",
+  "exportedFrom": "8320706",
+  "exportedAt": "2026-05-15T06:50:17Z",
   "abi": [
     {
       "type": "constructor",
