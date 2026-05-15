@@ -242,8 +242,8 @@ var require_AccessHub = __commonJS({
     module2.exports = {
       contractName: "AccessHub",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -839,8 +839,8 @@ var require_ClaimRegistry = __commonJS({
     module2.exports = {
       contractName: "ClaimRegistry",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -1626,8 +1626,8 @@ var require_ComplianceRegistry = __commonJS({
     module2.exports = {
       contractName: "ComplianceRegistry",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -2631,8 +2631,8 @@ var require_ConfigHub = __commonJS({
     module2.exports = {
       contractName: "ConfigHub",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -3907,8 +3907,8 @@ var require_MockUSDC = __commonJS({
     module2.exports = {
       contractName: "MockUSDC",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -4015,6 +4015,24 @@ var require_MockUSDC = __commonJS({
             }
           ],
           stateMutability: "view"
+        },
+        {
+          type: "function",
+          name: "burn",
+          inputs: [
+            {
+              name: "from",
+              type: "address",
+              internalType: "address"
+            },
+            {
+              name: "amount",
+              type: "uint256",
+              internalType: "uint256"
+            }
+          ],
+          outputs: [],
+          stateMutability: "nonpayable"
         },
         {
           type: "function",
@@ -4142,22 +4160,22 @@ var require_MockUSDC = __commonJS({
               internalType: "uint256"
             },
             {
-              name: "",
+              name: "deadline",
               type: "uint256",
               internalType: "uint256"
             },
             {
-              name: "",
+              name: "v",
               type: "uint8",
               internalType: "uint8"
             },
             {
-              name: "",
+              name: "r",
               type: "bytes32",
               internalType: "bytes32"
             },
             {
-              name: "",
+              name: "s",
               type: "bytes32",
               internalType: "bytes32"
             }
@@ -4299,6 +4317,33 @@ var require_MockUSDC = __commonJS({
             }
           ],
           anonymous: false
+        },
+        {
+          type: "error",
+          name: "ECDSAInvalidSignature",
+          inputs: []
+        },
+        {
+          type: "error",
+          name: "ECDSAInvalidSignatureLength",
+          inputs: [
+            {
+              name: "length",
+              type: "uint256",
+              internalType: "uint256"
+            }
+          ]
+        },
+        {
+          type: "error",
+          name: "ECDSAInvalidSignatureS",
+          inputs: [
+            {
+              name: "s",
+              type: "bytes32",
+              internalType: "bytes32"
+            }
+          ]
         },
         {
           type: "error",
@@ -4456,8 +4501,8 @@ var require_MockUSDT = __commonJS({
     module2.exports = {
       contractName: "MockUSDT",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -4899,8 +4944,8 @@ var require_PropertyToken = __commonJS({
     module2.exports = {
       contractName: "PropertyToken",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -7131,8 +7176,8 @@ var require_PropertyTokenFactory = __commonJS({
     module2.exports = {
       contractName: "PropertyTokenFactory",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -8962,8 +9007,8 @@ var require_RedemptionManager = __commonJS({
     module2.exports = {
       contractName: "RedemptionManager",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -12569,8 +12614,8 @@ var require_RedemptionStrategy = __commonJS({
     module2.exports = {
       contractName: "RedemptionStrategy",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -13503,8 +13548,8 @@ var require_RentCustodyContract = __commonJS({
     module2.exports = {
       contractName: "RentCustodyContract",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -15340,8 +15385,8 @@ var require_TradeContract = __commonJS({
     module2.exports = {
       contractName: "TradeContract",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -18004,8 +18049,8 @@ var require_Treasury = __commonJS({
     module2.exports = {
       contractName: "Treasury",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",
@@ -19649,8 +19694,8 @@ var require_UserRegistry = __commonJS({
     module2.exports = {
       contractName: "UserRegistry",
       version: "0.0.0",
-      exportedFrom: "7113aba",
-      exportedAt: "2026-05-14T07:14:24Z",
+      exportedFrom: "ff20ed7",
+      exportedAt: "2026-05-15T06:20:22Z",
       abi: [
         {
           type: "constructor",

@@ -96,8 +96,8 @@ declare function getDeployment(env: Environment, chainId: ChainId): Promise<Depl
 
 var contractName$d = "AccessHub";
 var version$d = "0.0.0";
-var exportedFrom$d = "7113aba";
-var exportedAt$d = "2026-05-14T07:14:24Z";
+var exportedFrom$d = "ff20ed7";
+var exportedAt$d = "2026-05-15T06:20:22Z";
 var abi$d = [
 	{
 		type: "constructor",
@@ -721,8 +721,8 @@ var AccessHub = {
 
 var contractName$c = "ConfigHub";
 var version$c = "0.0.0";
-var exportedFrom$c = "7113aba";
-var exportedAt$c = "2026-05-14T07:14:24Z";
+var exportedFrom$c = "ff20ed7";
+var exportedAt$c = "2026-05-15T06:20:22Z";
 var abi$c = [
 	{
 		type: "constructor",
@@ -2044,8 +2044,8 @@ var ConfigHub = {
 
 var contractName$b = "UserRegistry";
 var version$b = "0.0.0";
-var exportedFrom$b = "7113aba";
-var exportedAt$b = "2026-05-14T07:14:24Z";
+var exportedFrom$b = "ff20ed7";
+var exportedAt$b = "2026-05-15T06:20:22Z";
 var abi$b = [
 	{
 		type: "constructor",
@@ -3079,8 +3079,8 @@ var UserRegistry = {
 
 var contractName$a = "ComplianceRegistry";
 var version$a = "0.0.0";
-var exportedFrom$a = "7113aba";
-var exportedAt$a = "2026-05-14T07:14:24Z";
+var exportedFrom$a = "ff20ed7";
+var exportedAt$a = "2026-05-15T06:20:22Z";
 var abi$a = [
 	{
 		type: "constructor",
@@ -4123,8 +4123,8 @@ var ComplianceRegistry = {
 
 var contractName$9 = "ClaimRegistry";
 var version$9 = "0.0.0";
-var exportedFrom$9 = "7113aba";
-var exportedAt$9 = "2026-05-14T07:14:24Z";
+var exportedFrom$9 = "ff20ed7";
+var exportedAt$9 = "2026-05-15T06:20:22Z";
 var abi$9 = [
 	{
 		type: "constructor",
@@ -4945,8 +4945,8 @@ var ClaimRegistry = {
 
 var contractName$8 = "Treasury";
 var version$8 = "0.0.0";
-var exportedFrom$8 = "7113aba";
-var exportedAt$8 = "2026-05-14T07:14:24Z";
+var exportedFrom$8 = "ff20ed7";
+var exportedAt$8 = "2026-05-15T06:20:22Z";
 var abi$8 = [
 	{
 		type: "constructor",
@@ -6653,8 +6653,8 @@ var Treasury = {
 
 var contractName$7 = "RedemptionManager";
 var version$7 = "0.0.0";
-var exportedFrom$7 = "7113aba";
-var exportedAt$7 = "2026-05-14T07:14:24Z";
+var exportedFrom$7 = "ff20ed7";
+var exportedAt$7 = "2026-05-15T06:20:22Z";
 var abi$7 = [
 	{
 		type: "constructor",
@@ -10362,8 +10362,8 @@ var RedemptionManager = {
 
 var contractName$6 = "RedemptionStrategy";
 var version$6 = "0.0.0";
-var exportedFrom$6 = "7113aba";
-var exportedAt$6 = "2026-05-14T07:14:24Z";
+var exportedFrom$6 = "ff20ed7";
+var exportedAt$6 = "2026-05-15T06:20:22Z";
 var abi$6 = [
 	{
 		type: "constructor",
@@ -11348,8 +11348,8 @@ var RedemptionStrategy = {
 
 var contractName$5 = "TradeContract";
 var version$5 = "0.0.0";
-var exportedFrom$5 = "7113aba";
-var exportedAt$5 = "2026-05-14T07:14:24Z";
+var exportedFrom$5 = "ff20ed7";
+var exportedAt$5 = "2026-05-15T06:20:22Z";
 var abi$5 = [
 	{
 		type: "constructor",
@@ -14094,8 +14094,8 @@ var TradeContract = {
 
 var contractName$4 = "PropertyToken";
 var version$4 = "0.0.0";
-var exportedFrom$4 = "7113aba";
-var exportedAt$4 = "2026-05-14T07:14:24Z";
+var exportedFrom$4 = "ff20ed7";
+var exportedAt$4 = "2026-05-15T06:20:22Z";
 var abi$4 = [
 	{
 		type: "constructor",
@@ -16427,8 +16427,8 @@ var PropertyToken = {
 
 var contractName$3 = "PropertyTokenFactory";
 var version$3 = "0.0.0";
-var exportedFrom$3 = "7113aba";
-var exportedAt$3 = "2026-05-14T07:14:24Z";
+var exportedFrom$3 = "ff20ed7";
+var exportedAt$3 = "2026-05-15T06:20:22Z";
 var abi$3 = [
 	{
 		type: "constructor",
@@ -18336,8 +18336,8 @@ var PropertyTokenFactory = {
 
 var contractName$2 = "RentCustodyContract";
 var version$2 = "0.0.0";
-var exportedFrom$2 = "7113aba";
-var exportedAt$2 = "2026-05-14T07:14:24Z";
+var exportedFrom$2 = "ff20ed7";
+var exportedAt$2 = "2026-05-15T06:20:22Z";
 var abi$2 = [
 	{
 		type: "constructor",
@@ -20241,8 +20241,8 @@ var RentCustodyContract = {
 
 var contractName$1 = "MockUSDC";
 var version$1 = "0.0.0";
-var exportedFrom$1 = "7113aba";
-var exportedAt$1 = "2026-05-14T07:14:24Z";
+var exportedFrom$1 = "ff20ed7";
+var exportedAt$1 = "2026-05-15T06:20:22Z";
 var abi$1 = [
 	{
 		type: "constructor",
@@ -20350,6 +20350,25 @@ var abi$1 = [
 			}
 		],
 		stateMutability: "view"
+	},
+	{
+		type: "function",
+		name: "burn",
+		inputs: [
+			{
+				name: "from",
+				type: "address",
+				internalType: "address"
+			},
+			{
+				name: "amount",
+				type: "uint256",
+				internalType: "uint256"
+			}
+		],
+		outputs: [
+		],
+		stateMutability: "nonpayable"
 	},
 	{
 		type: "function",
@@ -20481,22 +20500,22 @@ var abi$1 = [
 				internalType: "uint256"
 			},
 			{
-				name: "",
+				name: "deadline",
 				type: "uint256",
 				internalType: "uint256"
 			},
 			{
-				name: "",
+				name: "v",
 				type: "uint8",
 				internalType: "uint8"
 			},
 			{
-				name: "",
+				name: "r",
 				type: "bytes32",
 				internalType: "bytes32"
 			},
 			{
-				name: "",
+				name: "s",
 				type: "bytes32",
 				internalType: "bytes32"
 			}
@@ -20642,6 +20661,34 @@ var abi$1 = [
 			}
 		],
 		anonymous: false
+	},
+	{
+		type: "error",
+		name: "ECDSAInvalidSignature",
+		inputs: [
+		]
+	},
+	{
+		type: "error",
+		name: "ECDSAInvalidSignatureLength",
+		inputs: [
+			{
+				name: "length",
+				type: "uint256",
+				internalType: "uint256"
+			}
+		]
+	},
+	{
+		type: "error",
+		name: "ECDSAInvalidSignatureS",
+		inputs: [
+			{
+				name: "s",
+				type: "bytes32",
+				internalType: "bytes32"
+			}
+		]
 	},
 	{
 		type: "error",
@@ -20800,8 +20847,8 @@ var MockUSDC = {
 
 var contractName = "MockUSDT";
 var version = "0.0.0";
-var exportedFrom = "7113aba";
-var exportedAt = "2026-05-14T07:14:24Z";
+var exportedFrom = "ff20ed7";
+var exportedAt = "2026-05-15T06:20:22Z";
 var abi = [
 	{
 		type: "constructor",
