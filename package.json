@@ -19,7 +19,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --no-splitting",
     "export-abi": "tsx scripts/export-abi.ts",
     "sync-deployments": "tsx scripts/sync-deployments.ts",
     "snapshot": "tsx scripts/snapshot.ts",
