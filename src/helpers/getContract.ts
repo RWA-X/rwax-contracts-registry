@@ -4,6 +4,8 @@ import type {
   ContractName,
   DeploymentFile,
   Environment,
+  NativeCurrency,
+  NetworkInfo,
 } from '../types/index.js';
 
 // ---------------------------------------------------------------------------
@@ -130,4 +132,58 @@ export async function getDeployment(
   chainId: ChainId,
 ): Promise<DeploymentFile> {
   return loadDeployment(env, chainId);
+}
+
+/**
+ * Get the native currency metadata for an env/chain (e.g. ETH, BNB).
+ *
+ * @example
+ * const native = await getNativeCurrency('production', 10);
+ * // { symbol: 'ETH', name: 'Ether', decimals: 18 }
+ */
+export async function getNativeCurrency(
+  env: Environment,
+  chainId: ChainId,
+): Promise<NativeCurrency | undefined> {
+  const deployment = await loadDeployment(env, chainId);
+  return deployment.nativeCurrency;
+}
+
+/**
+ * Get the accepted payment token(s) for an env/chain.
+ * Returns a single symbol string, or an array when multiple tokens are supported.
+ *
+ * @example
+ * const tokens = await getPaymentTokens('production', 10);
+ * // 'USDT'  or  ['USDT', 'USDC']
+ */
+export async function getPaymentTokens(
+  env: Environment,
+  chainId: ChainId,
+): Promise<string | string[] | undefined> {
+  const deployment = await loadDeployment(env, chainId);
+  return deployment.paymentTokens;
+}
+
+/**
+ * Get all network-level metadata for an env/chain in one call.
+ * Includes nativeCurrency and paymentTokens.
+ *
+ * @example
+ * const info = await getNetworkInfo('production', 10);
+ * info.nativeCurrency  // { symbol: 'ETH', name: 'Ether', decimals: 18 }
+ * info.paymentTokens   // 'USDT'
+ */
+export async function getNetworkInfo(
+  env: Environment,
+  chainId: ChainId,
+): Promise<NetworkInfo> {
+  const deployment = await loadDeployment(env, chainId);
+  return {
+    network: deployment.network,
+    chainId: deployment.chainId,
+    environment: deployment.environment,
+    nativeCurrency: deployment.nativeCurrency,
+    paymentTokens: deployment.paymentTokens,
+  };
 }

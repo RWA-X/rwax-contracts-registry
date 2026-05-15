@@ -25,7 +25,7 @@ npm install
 ## Quick Start
 
 ```ts
-import { getContract, getContractAddress } from '@rwax/contracts';
+import { getContract, getContractAddress, getNetworkInfo } from '@rwax/contracts';
 
 // Fetch full contract info (ABI + address) for OP Sepolia
 const info = await getContract('op-sepolia', 11155420, 'AccessHub');
@@ -34,6 +34,11 @@ console.log(info.abi);      // ABI array
 
 // Fetch just the address
 const addr = await getContractAddress('production', 10, 'Treasury');
+
+// Fetch network metadata (native currency + payment tokens)
+const network = await getNetworkInfo('production', 10);
+console.log(network.nativeCurrency);  // { symbol: 'ETH', name: 'Ether', decimals: 18 }
+console.log(network.paymentTokens);   // 'USDT'
 ```
 
 ---
@@ -80,6 +85,49 @@ Returns `ContractName[]` — all contracts available for a given environment + c
 ### `getDeployment(env, chainId)`
 
 Returns the full `DeploymentFile` JSON for a given environment + chain.
+
+### `getNativeCurrency(env, chainId)`
+
+Returns the `NativeCurrency` object for the chain, or `undefined` if not set.
+
+```ts
+const native = await getNativeCurrency('production', 10);
+// { symbol: 'ETH', name: 'Ether', decimals: 18 }
+```
+
+### `getPaymentTokens(env, chainId)`
+
+Returns the accepted payment token(s) for a given env/chain — either a single symbol string or an array when multiple tokens are supported. Returns `undefined` if not set.
+
+```ts
+const tokens = await getPaymentTokens('production', 10);
+// 'USDT'  or  ['USDT', 'USDC']
+```
+
+### `getNetworkInfo(env, chainId)`
+
+Convenience helper that returns all network-level metadata in one call as a `NetworkInfo` object:
+
+```ts
+interface NetworkInfo {
+  network: string;
+  chainId: ChainId;
+  environment: Environment;
+  nativeCurrency?: NativeCurrency;   // { symbol, name, decimals }
+  paymentTokens?: string | string[];
+}
+```
+
+```ts
+const info = await getNetworkInfo('production', 10);
+// {
+//   network: 'optimism',
+//   chainId: 10,
+//   environment: 'production',
+//   nativeCurrency: { symbol: 'ETH', name: 'Ether', decimals: 18 },
+//   paymentTokens: 'USDT'
+// }
+```
 
 ---
 

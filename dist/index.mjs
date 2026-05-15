@@ -133,6 +133,24 @@ async function listContracts(env, chainId) {
 async function getDeployment(env, chainId) {
   return loadDeployment(env, chainId);
 }
+async function getNativeCurrency(env, chainId) {
+  const deployment = await loadDeployment(env, chainId);
+  return deployment.nativeCurrency;
+}
+async function getPaymentTokens(env, chainId) {
+  const deployment = await loadDeployment(env, chainId);
+  return deployment.paymentTokens;
+}
+async function getNetworkInfo(env, chainId) {
+  const deployment = await loadDeployment(env, chainId);
+  return {
+    network: deployment.network,
+    chainId: deployment.chainId,
+    environment: deployment.environment,
+    nativeCurrency: deployment.nativeCurrency,
+    paymentTokens: deployment.paymentTokens
+  };
+}
 export {
   AccessHub_default as AccessHubAbi,
   ClaimRegistry_default as ClaimRegistryAbi,
@@ -151,5 +169,8 @@ export {
   getContract,
   getContractAddress,
   getDeployment,
+  getNativeCurrency,
+  getNetworkInfo,
+  getPaymentTokens,
   listContracts
 };

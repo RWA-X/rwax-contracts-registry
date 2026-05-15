@@ -4,9 +4,12 @@
  * Central registry for RWA-X smart contract ABIs, addresses, and metadata.
  *
  * @example
- * import { getContract } from '@rwax/contracts';
+ * import { getContract, getNetworkInfo } from '@rwax/contracts';
  *
  * const { address, abi } = await getContract('bsc-testnet', 97, 'TradeContract');
+ * const info = await getNetworkInfo('production', 10);
+ * // info.nativeCurrency => { symbol: 'ETH', name: 'Ether', decimals: 18 }
+ * // info.paymentTokens  => 'USDT'
  */
 
 export type {
@@ -17,6 +20,8 @@ export type {
   ContractName,
   DeploymentFile,
   Environment,
+  NativeCurrency,
+  NetworkInfo,
 } from './types/index.js';
 
 export {
@@ -24,6 +29,9 @@ export {
   getContractAddress,
   getDeployment,
   listContracts,
+  getNativeCurrency,
+  getPaymentTokens,
+  getNetworkInfo,
 } from './helpers/getContract.js';
 
 // ---------------------------------------------------------------------------

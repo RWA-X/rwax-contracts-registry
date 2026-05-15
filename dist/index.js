@@ -20708,6 +20708,9 @@ __export(index_exports, {
   getContract: () => getContract,
   getContractAddress: () => getContractAddress,
   getDeployment: () => getDeployment,
+  getNativeCurrency: () => getNativeCurrency,
+  getNetworkInfo: () => getNetworkInfo,
+  getPaymentTokens: () => getPaymentTokens,
   listContracts: () => listContracts
 });
 module.exports = __toCommonJS(index_exports);
@@ -20801,6 +20804,24 @@ async function listContracts(env, chainId) {
 async function getDeployment(env, chainId) {
   return loadDeployment(env, chainId);
 }
+async function getNativeCurrency(env, chainId) {
+  const deployment = await loadDeployment(env, chainId);
+  return deployment.nativeCurrency;
+}
+async function getPaymentTokens(env, chainId) {
+  const deployment = await loadDeployment(env, chainId);
+  return deployment.paymentTokens;
+}
+async function getNetworkInfo(env, chainId) {
+  const deployment = await loadDeployment(env, chainId);
+  return {
+    network: deployment.network,
+    chainId: deployment.chainId,
+    environment: deployment.environment,
+    nativeCurrency: deployment.nativeCurrency,
+    paymentTokens: deployment.paymentTokens
+  };
+}
 
 // src/index.ts
 var import_AccessHub = __toESM(require_AccessHub());
@@ -20836,5 +20857,8 @@ var import_MockUSDT = __toESM(require_MockUSDT());
   getContract,
   getContractAddress,
   getDeployment,
+  getNativeCurrency,
+  getNetworkInfo,
+  getPaymentTokens,
   listContracts
 });

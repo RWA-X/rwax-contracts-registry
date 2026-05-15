@@ -45,6 +45,27 @@ export type ContractName =
   | (string & {});
 
 /**
+ * Native currency metadata for a chain (from EIP-3085)
+ */
+export interface NativeCurrency {
+  symbol: string;
+  name: string;
+  decimals: number;
+}
+
+/**
+ * Network-level metadata returned by getNetworkInfo()
+ */
+export interface NetworkInfo {
+  network: string;
+  chainId: ChainId;
+  environment: Environment;
+  nativeCurrency?: NativeCurrency;
+  /** Single token symbol or array when multiple tokens are accepted */
+  paymentTokens?: string | string[];
+}
+
+/**
  * Single contract entry in a deployment file
  */
 export interface ContractEntry {
@@ -81,6 +102,12 @@ export interface DeploymentFile {
   environment: Environment;
   deployer?: string;
   deployedAt?: string;
+  gitCommit?: string;
+  notes?: string;
+  /** Native currency of the chain (e.g. ETH, BNB) */
+  nativeCurrency?: NativeCurrency;
+  /** Accepted payment token(s) — single symbol or array */
+  paymentTokens?: string | string[];
   /** Map of contract name → entry */
   contracts: Record<ContractName, ContractEntry>;
 }

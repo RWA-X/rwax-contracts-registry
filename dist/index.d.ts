@@ -11,6 +11,25 @@ type ChainId = 1 | 10 | 56 | 97 | 420 | 421614 | 11155420;
  */
 type ContractName = 'AccessHub' | 'ConfigHub' | 'UserRegistry' | 'ComplianceRegistry' | 'ClaimRegistry' | 'Treasury' | 'RedemptionManager' | 'RedemptionStrategy' | 'TradeContract' | 'PropertyToken' | 'PropertyTokenFactory' | 'RentCustodyContract' | 'RwaTimelockController' | 'MockUSDC' | 'MockUSDT' | 'PropertyCodeGenerator' | (string & {});
 /**
+ * Native currency metadata for a chain (from EIP-3085)
+ */
+interface NativeCurrency {
+    symbol: string;
+    name: string;
+    decimals: number;
+}
+/**
+ * Network-level metadata returned by getNetworkInfo()
+ */
+interface NetworkInfo {
+    network: string;
+    chainId: ChainId;
+    environment: Environment;
+    nativeCurrency?: NativeCurrency;
+    /** Single token symbol or array when multiple tokens are accepted */
+    paymentTokens?: string | string[];
+}
+/**
  * Single contract entry in a deployment file
  */
 interface ContractEntry {
@@ -46,6 +65,12 @@ interface DeploymentFile {
     environment: Environment;
     deployer?: string;
     deployedAt?: string;
+    gitCommit?: string;
+    notes?: string;
+    /** Native currency of the chain (e.g. ETH, BNB) */
+    nativeCurrency?: NativeCurrency;
+    /** Accepted payment token(s) — single symbol or array */
+    paymentTokens?: string | string[];
     /** Map of contract name → entry */
     contracts: Record<ContractName, ContractEntry>;
 }
@@ -93,6 +118,33 @@ declare function listContracts(env: Environment, chainId: ChainId): Promise<Cont
  * Get the full deployment manifest for an env/chain.
  */
 declare function getDeployment(env: Environment, chainId: ChainId): Promise<DeploymentFile>;
+/**
+ * Get the native currency metadata for an env/chain (e.g. ETH, BNB).
+ *
+ * @example
+ * const native = await getNativeCurrency('production', 10);
+ * // { symbol: 'ETH', name: 'Ether', decimals: 18 }
+ */
+declare function getNativeCurrency(env: Environment, chainId: ChainId): Promise<NativeCurrency | undefined>;
+/**
+ * Get the accepted payment token(s) for an env/chain.
+ * Returns a single symbol string, or an array when multiple tokens are supported.
+ *
+ * @example
+ * const tokens = await getPaymentTokens('production', 10);
+ * // 'USDT'  or  ['USDT', 'USDC']
+ */
+declare function getPaymentTokens(env: Environment, chainId: ChainId): Promise<string | string[] | undefined>;
+/**
+ * Get all network-level metadata for an env/chain in one call.
+ * Includes nativeCurrency and paymentTokens.
+ *
+ * @example
+ * const info = await getNetworkInfo('production', 10);
+ * info.nativeCurrency  // { symbol: 'ETH', name: 'Ether', decimals: 18 }
+ * info.paymentTokens   // 'USDT'
+ */
+declare function getNetworkInfo(env: Environment, chainId: ChainId): Promise<NetworkInfo>;
 
 var contractName$d = "AccessHub";
 var version$d = "0.0.0";
@@ -21298,4 +21350,4 @@ var MockUSDT = {
 	abi: abi
 };
 
-export { type AbiFile, AccessHub as AccessHubAbi, type ChainId, ClaimRegistry as ClaimRegistryAbi, ComplianceRegistry as ComplianceRegistryAbi, ConfigHub as ConfigHubAbi, type ContractEntry, type ContractInfo, type ContractName, type DeploymentFile, type Environment, MockUSDC as MockUSDCAbi, MockUSDT as MockUSDTAbi, PropertyToken as PropertyTokenAbi, PropertyTokenFactory as PropertyTokenFactoryAbi, RedemptionManager as RedemptionManagerAbi, RedemptionStrategy as RedemptionStrategyAbi, RentCustodyContract as RentCustodyContractAbi, TradeContract as TradeContractAbi, Treasury as TreasuryAbi, UserRegistry as UserRegistryAbi, getContract, getContractAddress, getDeployment, listContracts };
+export { type AbiFile, AccessHub as AccessHubAbi, type ChainId, ClaimRegistry as ClaimRegistryAbi, ComplianceRegistry as ComplianceRegistryAbi, ConfigHub as ConfigHubAbi, type ContractEntry, type ContractInfo, type ContractName, type DeploymentFile, type Environment, MockUSDC as MockUSDCAbi, MockUSDT as MockUSDTAbi, type NativeCurrency, type NetworkInfo, PropertyToken as PropertyTokenAbi, PropertyTokenFactory as PropertyTokenFactoryAbi, RedemptionManager as RedemptionManagerAbi, RedemptionStrategy as RedemptionStrategyAbi, RentCustodyContract as RentCustodyContractAbi, TradeContract as TradeContractAbi, Treasury as TreasuryAbi, UserRegistry as UserRegistryAbi, getContract, getContractAddress, getDeployment, getNativeCurrency, getNetworkInfo, getPaymentTokens, listContracts };
