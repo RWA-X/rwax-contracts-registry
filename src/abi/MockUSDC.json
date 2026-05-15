@@ -1,8 +1,8 @@
 {
   "contractName": "MockUSDC",
   "version": "0.0.0",
-  "exportedFrom": "7113aba",
-  "exportedAt": "2026-05-14T07:14:24Z",
+  "exportedFrom": "ff20ed7",
+  "exportedAt": "2026-05-15T06:20:22Z",
   "abi": [
     {
       "type": "constructor",
@@ -109,6 +109,24 @@
         }
       ],
       "stateMutability": "view"
+    },
+    {
+      "type": "function",
+      "name": "burn",
+      "inputs": [
+        {
+          "name": "from",
+          "type": "address",
+          "internalType": "address"
+        },
+        {
+          "name": "amount",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ],
+      "outputs": [],
+      "stateMutability": "nonpayable"
     },
     {
       "type": "function",
@@ -236,22 +254,22 @@
           "internalType": "uint256"
         },
         {
-          "name": "",
+          "name": "deadline",
           "type": "uint256",
           "internalType": "uint256"
         },
         {
-          "name": "",
+          "name": "v",
           "type": "uint8",
           "internalType": "uint8"
         },
         {
-          "name": "",
+          "name": "r",
           "type": "bytes32",
           "internalType": "bytes32"
         },
         {
-          "name": "",
+          "name": "s",
           "type": "bytes32",
           "internalType": "bytes32"
         }
@@ -393,6 +411,33 @@
         }
       ],
       "anonymous": false
+    },
+    {
+      "type": "error",
+      "name": "ECDSAInvalidSignature",
+      "inputs": []
+    },
+    {
+      "type": "error",
+      "name": "ECDSAInvalidSignatureLength",
+      "inputs": [
+        {
+          "name": "length",
+          "type": "uint256",
+          "internalType": "uint256"
+        }
+      ]
+    },
+    {
+      "type": "error",
+      "name": "ECDSAInvalidSignatureS",
+      "inputs": [
+        {
+          "name": "s",
+          "type": "bytes32",
+          "internalType": "bytes32"
+        }
+      ]
     },
     {
       "type": "error",
