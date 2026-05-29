@@ -137,8 +137,8 @@ var require__2 = __commonJS({
       chainId: 10,
       environment: "production",
       deployer: "",
-      deployedAt: "2026-03-30T00:00:00Z",
-      gitCommit: "7113aba",
+      deployedAt: "2026-05-29T07:54:00Z",
+      gitCommit: "1a27102",
       notes: "OP Mainnet MockUSDT test deployment \u2014 verified 2026-03-30",
       contracts: {
         AccessHub: {
@@ -154,10 +154,12 @@ var require__2 = __commonJS({
           proxyType: "uups"
         },
         UserRegistry: {
-          address: "0xd6ECAa61C371C75E88CD6Fd8EE6946Fe81832B6D",
+          address: "0x9cabcdbae8ce3635d513180ea71156b80b4e8445",
           implementation: "0x156e824256922CCb133F04d3354339254A6Ae5D8",
           proxy: true,
-          proxyType: "uups"
+          proxyType: "uups",
+          gitCommit: "1a27102",
+          deployedAt: "2026-05-29T07:54:00Z"
         },
         ComplianceRegistry: {
           address: "0x54E678DD50Af362E21292358791F53Ea357CACcf",
@@ -211,10 +213,12 @@ var require__2 = __commonJS({
           proxyType: "uups"
         },
         RentCustodyContract: {
-          address: "0x6427cFdf05118E271C0574783b578A937C69Bc9F",
+          address: "0xbe175e423b64f870e09b144f283944db5e441992",
           implementation: "0x21333c955fD4485E8BF4481F4980403C7C0Ba541",
           proxy: true,
-          proxyType: "uups"
+          proxyType: "uups",
+          gitCommit: "1a27102",
+          deployedAt: "2026-05-29T07:54:00Z"
         },
         RwaTimelockController: {
           address: "0xef631416D5f3931478BD0805283B0F984bC11968",
@@ -224,6 +228,16 @@ var require__2 = __commonJS({
           address: "0xaC2C5c54Cb15B793111440D3fE6Dbf4A7431eF85",
           proxy: false,
           notes: "Mock USDT used as payment token for this deployment"
+        },
+        InsuranceClaimStrategy: {
+          address: "0xd01c621b19a42206024dbf06a7d2b7dceb7bb681",
+          gitCommit: "1a27102",
+          deployedAt: "2026-05-29T07:54:00Z"
+        },
+        ERC1967Proxy: {
+          address: "0x537072fffc35f7d93597354431853ed920fe2ef1",
+          gitCommit: "1a27102",
+          deployedAt: "2026-05-29T07:54:00Z"
         }
       },
       nativeCurrency: {
@@ -13548,8 +13562,8 @@ var require_RentCustodyContract = __commonJS({
     module.exports = {
       contractName: "RentCustodyContract",
       version: "0.0.0",
-      exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:54:24Z",
+      exportedFrom: "1a27102",
+      exportedAt: "2026-05-29T07:54:00Z",
       abi: [
         {
           type: "constructor",
@@ -19694,8 +19708,8 @@ var require_UserRegistry = __commonJS({
     module.exports = {
       contractName: "UserRegistry",
       version: "0.0.0",
-      exportedFrom: "8320706",
-      exportedAt: "2026-05-15T06:54:24Z",
+      exportedFrom: "1a27102",
+      exportedAt: "2026-05-29T07:54:00Z",
       abi: [
         {
           type: "constructor",
@@ -20135,6 +20149,11 @@ var require_UserRegistry = __commonJS({
               name: "reason",
               type: "string",
               internalType: "string"
+            },
+            {
+              name: "countryCode",
+              type: "uint16",
+              internalType: "uint16"
             }
           ],
           outputs: [],

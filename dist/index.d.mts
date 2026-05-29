@@ -2096,8 +2096,8 @@ var ConfigHub = {
 
 var contractName$b = "UserRegistry";
 var version$b = "0.0.0";
-var exportedFrom$b = "8320706";
-var exportedAt$b = "2026-05-15T06:54:24Z";
+var exportedFrom$b = "1a27102";
+var exportedAt$b = "2026-05-29T07:54:00Z";
 var abi$b = [
 	{
 		type: "constructor",
@@ -2556,6 +2556,11 @@ var abi$b = [
 				name: "reason",
 				type: "string",
 				internalType: "string"
+			},
+			{
+				name: "countryCode",
+				type: "uint16",
+				internalType: "uint16"
 			}
 		],
 		outputs: [
@@ -18388,8 +18393,8 @@ var PropertyTokenFactory = {
 
 var contractName$2 = "RentCustodyContract";
 var version$2 = "0.0.0";
-var exportedFrom$2 = "8320706";
-var exportedAt$2 = "2026-05-15T06:54:24Z";
+var exportedFrom$2 = "1a27102";
+var exportedAt$2 = "2026-05-29T07:54:00Z";
 var abi$2 = [
 	{
 		type: "constructor",
