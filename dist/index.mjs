@@ -154,8 +154,8 @@ var require__2 = __commonJS({
           proxyType: "uups"
         },
         UserRegistry: {
-          address: "0x9cabcdbae8ce3635d513180ea71156b80b4e8445",
-          implementation: "0x156e824256922CCb133F04d3354339254A6Ae5D8",
+          address: "0xd6ECAa61C371C75E88CD6Fd8EE6946Fe81832B6D",
+          implementation: "0x9cabcdbae8ce3635d513180ea71156b80b4e8445",
           proxy: true,
           proxyType: "uups",
           gitCommit: "1a27102",
@@ -213,8 +213,8 @@ var require__2 = __commonJS({
           proxyType: "uups"
         },
         RentCustodyContract: {
-          address: "0xbe175e423b64f870e09b144f283944db5e441992",
-          implementation: "0x21333c955fD4485E8BF4481F4980403C7C0Ba541",
+          address: "0x6427cFdf05118E271C0574783b578A937C69Bc9F",
+          implementation: "0xbe175e423b64f870e09b144f283944db5e441992",
           proxy: true,
           proxyType: "uups",
           gitCommit: "1a27102",
@@ -230,12 +230,10 @@ var require__2 = __commonJS({
           notes: "Mock USDT used as payment token for this deployment"
         },
         InsuranceClaimStrategy: {
-          address: "0xd01c621b19a42206024dbf06a7d2b7dceb7bb681",
-          gitCommit: "1a27102",
-          deployedAt: "2026-05-29T07:54:00Z"
-        },
-        ERC1967Proxy: {
           address: "0x537072fffc35f7d93597354431853ed920fe2ef1",
+          implementation: "0xd01c621b19a42206024dbf06a7d2b7dceb7bb681",
+          proxy: true,
+          proxyType: "uups",
           gitCommit: "1a27102",
           deployedAt: "2026-05-29T07:54:00Z"
         }
