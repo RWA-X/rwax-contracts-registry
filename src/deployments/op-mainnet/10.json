@@ -20,7 +20,7 @@
     },
     "UserRegistry": {
       "address": "0xd6ECAa61C371C75E88CD6Fd8EE6946Fe81832B6D",
-      "implementation": "0x156e824256922CCb133F04d3354339254A6Ae5D8",
+      "implementation": "0x9cabcdbae8ce3635d513180ea71156b80b4e8445",
       "proxy": true,
       "proxyType": "uups"
     },
@@ -77,7 +77,7 @@
     },
     "RentCustodyContract": {
       "address": "0x6427cFdf05118E271C0574783b578A937C69Bc9F",
-      "implementation": "0x21333c955fD4485E8BF4481F4980403C7C0Ba541",
+      "implementation": "0x4F3eEB446e732c128173448891Dd4252C957ce6A",
       "proxy": true,
       "proxyType": "uups"
     },
