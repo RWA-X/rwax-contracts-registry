@@ -1,1270 +1,1270 @@
 {
-  "contractName": "ConfigHub",
-  "version": "0.0.0",
-  "exportedFrom": "8320706",
-  "exportedAt": "2026-05-15T06:54:24Z",
   "abi": [
     {
-      "type": "constructor",
       "inputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "constructor"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "COMPLIANCE_OFFICER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "DEFAULT_DAILY_LIMIT",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint128",
           "name": "",
-          "type": "uint128",
-          "internalType": "uint128"
+          "type": "uint128"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "DEFAULT_SINGLE_LIMIT",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint128",
           "name": "",
-          "type": "uint128",
-          "internalType": "uint128"
+          "type": "uint128"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "EMERGENCY_WITHDRAWER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "GOVERNANCE_ADMIN_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "MAX_FEE_BPS",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint16",
           "name": "",
-          "type": "uint16",
-          "internalType": "uint16"
+          "type": "uint16"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "OPERATIONS_MANAGER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "OPERATOR_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "PAUSE_GUARDIAN_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "RENT_ADMIN_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "SYSTEM_CONFIG_MANAGER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "UPGRADER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "UPGRADE_INTERFACE_VERSION",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "string",
           "name": "",
-          "type": "string",
-          "internalType": "string"
+          "type": "string"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "accessHub",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "contract IAccessHub",
           "name": "",
-          "type": "address",
-          "internalType": "contract IAccessHub"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "defaultPaymentToken",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "address",
           "name": "",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        }
+      ],
       "name": "getEmergencyLimit",
-      "inputs": [
-        {
-          "name": "token",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
-          "name": "limit",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.EmergencyLimit",
           "components": [
             {
+              "internalType": "uint128",
               "name": "singleLimit",
-              "type": "uint128",
-              "internalType": "uint128"
+              "type": "uint128"
             },
             {
+              "internalType": "uint128",
               "name": "dailyLimit",
-              "type": "uint128",
-              "internalType": "uint128"
+              "type": "uint128"
             },
             {
+              "internalType": "uint40",
               "name": "windowStart",
-              "type": "uint40",
-              "internalType": "uint40"
+              "type": "uint40"
             },
             {
+              "internalType": "uint128",
               "name": "spentInWindow",
-              "type": "uint128",
-              "internalType": "uint128"
+              "type": "uint128"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.EmergencyLimit",
+          "name": "limit",
+          "type": "tuple"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "getFeeConfig",
-      "inputs": [],
       "outputs": [
         {
-          "name": "",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.FeeConfig",
           "components": [
             {
+              "internalType": "uint16",
               "name": "mintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "redeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "tradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "rentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "managementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "liquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxMintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxRedeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxTradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxRentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxManagementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxLiquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "address",
               "name": "feeRecipient",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.FeeConfig",
+          "name": "",
+          "type": "tuple"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "getSystemParams",
-      "inputs": [],
       "outputs": [
         {
-          "name": "",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.SystemParams",
           "components": [
             {
+              "internalType": "address",
               "name": "treasury",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "address",
               "name": "defaultPaymentToken",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "uint256",
               "name": "minPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "maxPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.SystemParams",
+          "name": "",
+          "type": "tuple"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "globalComplianceEnabled",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bool",
           "name": "",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "initialize",
       "inputs": [
         {
+          "internalType": "address",
           "name": "_accessHub",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
-          "name": "_feeConfig",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.FeeConfig",
           "components": [
             {
+              "internalType": "uint16",
               "name": "mintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "redeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "tradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "rentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "managementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "liquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxMintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxRedeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxTradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxRentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxManagementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxLiquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "address",
               "name": "feeRecipient",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.FeeConfig",
+          "name": "_feeConfig",
+          "type": "tuple"
         },
         {
-          "name": "_systemParams",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.SystemParams",
           "components": [
             {
+              "internalType": "address",
               "name": "treasury",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "address",
               "name": "defaultPaymentToken",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "uint256",
               "name": "minPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "maxPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.SystemParams",
+          "name": "_systemParams",
+          "type": "tuple"
         }
       ],
+      "name": "initialize",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "caller",
+          "type": "address"
+        }
+      ],
       "name": "isEmergencyValidatorCaller",
-      "inputs": [
-        {
-          "name": "caller",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "bool",
           "name": "",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "proxiableUUID",
       "inputs": [],
+      "name": "proxiableUUID",
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "reinitialize",
       "inputs": [
         {
+          "internalType": "bool",
           "name": "_globalComplianceEnabled",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
+      "name": "reinitialize",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setEmergencyValidatorCaller",
       "inputs": [
         {
+          "internalType": "address",
           "name": "caller",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "bool",
           "name": "allowed",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
+      "name": "setEmergencyValidatorCaller",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setEmergencyWithdrawLimit",
       "inputs": [
         {
+          "internalType": "address",
           "name": "token",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "uint256",
           "name": "singleLimit",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "dailyLimit",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
+      "name": "setEmergencyWithdrawLimit",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setFeeConfig",
       "inputs": [
         {
-          "name": "_feeConfig",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.FeeConfig",
           "components": [
             {
+              "internalType": "uint16",
               "name": "mintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "redeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "tradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "rentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "managementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "liquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxMintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxRedeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxTradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxRentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxManagementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "uint16",
               "name": "maxLiquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
+              "type": "uint16"
             },
             {
+              "internalType": "address",
               "name": "feeRecipient",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.FeeConfig",
+          "name": "_feeConfig",
+          "type": "tuple"
         }
       ],
+      "name": "setFeeConfig",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setGlobalComplianceEnabled",
       "inputs": [
         {
+          "internalType": "bool",
           "name": "enabled",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
+      "name": "setGlobalComplianceEnabled",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setSystemParams",
       "inputs": [
         {
-          "name": "_systemParams",
-          "type": "tuple",
-          "internalType": "struct IConfigHub.SystemParams",
           "components": [
             {
+              "internalType": "address",
               "name": "treasury",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "address",
               "name": "defaultPaymentToken",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "uint256",
               "name": "minPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "maxPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             }
-          ]
+          ],
+          "internalType": "struct IConfigHub.SystemParams",
+          "name": "_systemParams",
+          "type": "tuple"
         }
       ],
+      "name": "setSystemParams",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "upgradeToAndCall",
       "inputs": [
         {
+          "internalType": "address",
           "name": "newImplementation",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "bytes",
           "name": "data",
-          "type": "bytes",
-          "internalType": "bytes"
+          "type": "bytes"
         }
       ],
+      "name": "upgradeToAndCall",
       "outputs": [],
-      "stateMutability": "payable"
+      "stateMutability": "payable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
       "name": "validateEmergencyWithdraw",
-      "inputs": [
-        {
-          "name": "token",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "validateEmergencyWithdrawByOperator",
       "inputs": [
         {
+          "internalType": "address",
           "name": "token",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "uint256",
           "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "address",
           "name": "operator",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
+      "name": "validateEmergencyWithdrawByOperator",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "event",
-      "name": "EmergencyLimitUpdated",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "token",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
         },
         {
-          "name": "limit",
-          "type": "tuple",
+          "components": [
+            {
+              "internalType": "uint128",
+              "name": "singleLimit",
+              "type": "uint128"
+            },
+            {
+              "internalType": "uint128",
+              "name": "dailyLimit",
+              "type": "uint128"
+            },
+            {
+              "internalType": "uint40",
+              "name": "windowStart",
+              "type": "uint40"
+            },
+            {
+              "internalType": "uint128",
+              "name": "spentInWindow",
+              "type": "uint128"
+            }
+          ],
           "indexed": false,
           "internalType": "struct IConfigHub.EmergencyLimit",
+          "name": "limit",
+          "type": "tuple"
+        }
+      ],
+      "name": "EmergencyLimitUpdated",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "spentInWindow",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint40",
+          "name": "windowStart",
+          "type": "uint40"
+        }
+      ],
+      "name": "EmergencySpendingRecorded",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "caller",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "bool",
+          "name": "allowed",
+          "type": "bool"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "setter",
+          "type": "address"
+        }
+      ],
+      "name": "EmergencyValidatorCallerUpdated",
+      "type": "event"
+    },
+    {
+      "anonymous": false,
+      "inputs": [
+        {
           "components": [
             {
-              "name": "singleLimit",
-              "type": "uint128",
-              "internalType": "uint128"
+              "internalType": "uint16",
+              "name": "mintFeeBps",
+              "type": "uint16"
             },
             {
-              "name": "dailyLimit",
-              "type": "uint128",
-              "internalType": "uint128"
+              "internalType": "uint16",
+              "name": "redeemFeeBps",
+              "type": "uint16"
             },
             {
-              "name": "windowStart",
-              "type": "uint40",
-              "internalType": "uint40"
+              "internalType": "uint16",
+              "name": "tradeFeeBps",
+              "type": "uint16"
             },
             {
-              "name": "spentInWindow",
-              "type": "uint128",
-              "internalType": "uint128"
+              "internalType": "uint16",
+              "name": "rentFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "managementFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "liquidationFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "maxMintFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "maxRedeemFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "maxTradeFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "maxRentFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "maxManagementFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "uint16",
+              "name": "maxLiquidationFeeBps",
+              "type": "uint16"
+            },
+            {
+              "internalType": "address",
+              "name": "feeRecipient",
+              "type": "address"
             }
-          ]
-        }
-      ],
-      "anonymous": false
-    },
-    {
-      "type": "event",
-      "name": "EmergencySpendingRecorded",
-      "inputs": [
-        {
-          "name": "token",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "spentInWindow",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "windowStart",
-          "type": "uint40",
-          "indexed": false,
-          "internalType": "uint40"
-        }
-      ],
-      "anonymous": false
-    },
-    {
-      "type": "event",
-      "name": "EmergencyValidatorCallerUpdated",
-      "inputs": [
-        {
-          "name": "caller",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "allowed",
-          "type": "bool",
-          "indexed": true,
-          "internalType": "bool"
-        },
-        {
-          "name": "setter",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        }
-      ],
-      "anonymous": false
-    },
-    {
-      "type": "event",
-      "name": "FeeConfigUpdated",
-      "inputs": [
-        {
-          "name": "newConfig",
-          "type": "tuple",
+          ],
           "indexed": false,
           "internalType": "struct IConfigHub.FeeConfig",
-          "components": [
-            {
-              "name": "mintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "redeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "tradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "rentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "managementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "liquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "maxMintFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "maxRedeemFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "maxTradeFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "maxRentFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "maxManagementFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "maxLiquidationFeeBps",
-              "type": "uint16",
-              "internalType": "uint16"
-            },
-            {
-              "name": "feeRecipient",
-              "type": "address",
-              "internalType": "address"
-            }
-          ]
+          "name": "newConfig",
+          "type": "tuple"
         }
       ],
-      "anonymous": false
+      "name": "FeeConfigUpdated",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "GlobalComplianceStatusChanged",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "enabled",
-          "type": "bool",
           "indexed": true,
-          "internalType": "bool"
+          "internalType": "bool",
+          "name": "enabled",
+          "type": "bool"
         },
         {
-          "name": "setter",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "setter",
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "GlobalComplianceStatusChanged",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "Initialized",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "version",
-          "type": "uint64",
           "indexed": false,
-          "internalType": "uint64"
+          "internalType": "uint64",
+          "name": "version",
+          "type": "uint64"
         }
       ],
-      "anonymous": false
+      "name": "Initialized",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "SystemParamsUpdated",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "newParams",
-          "type": "tuple",
+          "components": [
+            {
+              "internalType": "address",
+              "name": "treasury",
+              "type": "address"
+            },
+            {
+              "internalType": "address",
+              "name": "defaultPaymentToken",
+              "type": "address"
+            },
+            {
+              "internalType": "uint256",
+              "name": "minPropertyValuation",
+              "type": "uint256"
+            },
+            {
+              "internalType": "uint256",
+              "name": "maxPropertyValuation",
+              "type": "uint256"
+            }
+          ],
           "indexed": false,
           "internalType": "struct IConfigHub.SystemParams",
-          "components": [
-            {
-              "name": "treasury",
-              "type": "address",
-              "internalType": "address"
-            },
-            {
-              "name": "defaultPaymentToken",
-              "type": "address",
-              "internalType": "address"
-            },
-            {
-              "name": "minPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
-            },
-            {
-              "name": "maxPropertyValuation",
-              "type": "uint256",
-              "internalType": "uint256"
-            }
-          ]
+          "name": "newParams",
+          "type": "tuple"
         }
       ],
-      "anonymous": false
+      "name": "SystemParamsUpdated",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "Upgraded",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "implementation",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "implementation",
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "Upgraded",
+      "type": "event"
     },
     {
-      "type": "error",
-      "name": "AddressEmptyCode",
       "inputs": [
         {
+          "internalType": "address",
           "name": "target",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "AddressEmptyCode",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "ERC1967InvalidImplementation",
       "inputs": [
         {
+          "internalType": "address",
           "name": "implementation",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "ERC1967InvalidImplementation",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ERC1967NonPayable",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "ExceedsDailyLimit",
       "inputs": [
         {
+          "internalType": "uint256",
           "name": "newSpent",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "dailyLimit",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "ExceedsDailyLimit",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "ExceedsSingleLimit",
       "inputs": [
         {
+          "internalType": "uint256",
           "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "singleLimit",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "ExceedsSingleLimit",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "FailedInnerCall",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "FeeTooHigh",
       "inputs": [
         {
+          "internalType": "bytes32",
           "name": "feeType",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         },
         {
+          "internalType": "uint256",
           "name": "fee",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "maxFee",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "FeeTooHigh",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "InvalidInitialization",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "InvalidLimitRatio",
       "inputs": [
         {
+          "internalType": "uint256",
           "name": "singleLimit",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "dailyLimit",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "InvalidLimitRatio",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "InvalidMaxValuation",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "InvalidMinValuation",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "InvalidOperator",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "LimitOverflow",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "MaxFeeTooHigh",
       "inputs": [
         {
+          "internalType": "bytes32",
           "name": "feeType",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         },
         {
+          "internalType": "uint256",
           "name": "maxFee",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "cap",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "MaxFeeTooHigh",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "MissingRole",
       "inputs": [
         {
+          "internalType": "bytes32",
           "name": "role",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         },
         {
+          "internalType": "address",
           "name": "caller",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "MissingRole",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "NotInitializing",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "PaymentTokenRotationNotAllowed",
       "inputs": [
         {
+          "internalType": "address",
           "name": "oldToken",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "address",
           "name": "newToken",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "PaymentTokenRotationNotAllowed",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "UUPSUnauthorizedCallContext",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UUPSUnsupportedProxiableUUID",
       "inputs": [
         {
+          "internalType": "bytes32",
           "name": "slot",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
-      ]
+      ],
+      "name": "UUPSUnsupportedProxiableUUID",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UnauthorizedValidatorCaller",
       "inputs": [
         {
+          "internalType": "address",
           "name": "caller",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "UnauthorizedValidatorCaller",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroAccessHub",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroAmount",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroCaller",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroFeeRecipient",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroLimit",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroPaymentToken",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroToken",
-      "inputs": []
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [],
       "name": "ZeroTreasury",
-      "inputs": []
+      "type": "error"
     }
-  ]
+  ],
+  "contractName": "ConfigHub",
+  "exportedAt": "2026-06-18T11:40:17Z",
+  "exportedFrom": "e1a2937",
+  "version": "0.0.0"
 }

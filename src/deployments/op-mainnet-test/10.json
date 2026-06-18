@@ -1,0 +1,117 @@
+{
+  "chainId": 10,
+  "contracts": {
+    "AccessHub": {
+      "address": "0x270877a8f2af26f44b0d36a70cf2b7195879f29b",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x04e4e5dd814fce3195ee894ff1b5086858b49102",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "ClaimRegistry": {
+      "address": "0x26dcfb76e8666342e40fe5efe14bb75e8aa5884f",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0xebde5cbbe5036c3c0454c426929328d8f628a47d",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "ComplianceRegistry": {
+      "address": "0xd67b65ecda7a69a813b3348e3afde4de945ad500",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x8ea11be72ff78b1fef81b93b22e4157ab85f4b5e",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "ConfigHub": {
+      "address": "0x467e0855dbb33d6e92758f23ec69697ce7c48558",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x373a995d77ddc32b6f8b59fdb33eb3df5bc11050",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "InsuranceClaimStrategy": {
+      "address": "0x78da0d0bfea6f43f9b6088b819a52ed90fa9e26a",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0xa665bb5c5dc9fe97842992a98b734103afa3084c",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "PropertyTokenFactory": {
+      "address": "0xa31f1e608c93682b1560d116622890194d812dd9",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0xd45894a37f15d1948cf563add35fda07be5ceb63",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "PropertyTokenFactoryBscCompat": {
+      "address": "0xa31f1e608c93682b1560d116622890194d812dd9",
+      "deployedAt": "2026-06-18T11:28:17Z",
+      "gitCommit": "e1a2937"
+    },
+    "RedemptionManager": {
+      "address": "0x83cf81105439bd5ba7dfcdc6d58f576ad5368a58",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x52c4faeed83a45fa2ddd83b6d579b476cf37f0b3",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "RedemptionStrategy": {
+      "address": "0x6d2c92f0c98d52f9272cd009311ab1053416b840",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x0dbdffa19783b707403238ea697ca24f3fdf2dca",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "RentCustodyContract": {
+      "address": "0x70d50c9665a4cd96a18c7855c34cb4dee431cecd",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x82b389350777bbdffe4c673f428aafa5c7e48832",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "TradeContract": {
+      "address": "0x2e8043e99755e7e1fd88cdb2f556035f95c8f490",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x9ef545726140356b7719439311bb57989e7fb943",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "Treasury": {
+      "address": "0xfd1d3112bad0e5230bc55361c6f355cd464bb554",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x6363791cb934206e518ba215fe2fa519344a175e",
+      "proxy": true,
+      "proxyType": "uups"
+    },
+    "UserRegistry": {
+      "address": "0x664f8e608a7ad5f4d0e8630447236a58e774f51e",
+      "deployedAt": "2026-06-18T11:40:17Z",
+      "gitCommit": "e1a2937",
+      "implementation": "0x0d9ab44f9d0e1d27cb7df93ebe623d06b7d5e1ee",
+      "proxy": true,
+      "proxyType": "uups"
+    }
+  },
+  "deployedAt": "2026-06-18T11:40:17Z",
+  "deployer": "",
+  "environment": "op-mainnet-test",
+  "gitCommit": "e1a2937",
+  "nativeCurrency": {
+    "decimals": 18,
+    "name": "Ether",
+    "symbol": "ETH"
+  },
+  "network": "op-mainnet-test",
+  "paymentTokens": "USDT"
+}

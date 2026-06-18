@@ -1,3601 +1,3601 @@
 {
-  "contractName": "RedemptionManager",
-  "version": "0.0.0",
-  "exportedFrom": "8320706",
-  "exportedAt": "2026-05-15T06:54:24Z",
   "abi": [
     {
-      "type": "constructor",
       "inputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "constructor"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "COMPLIANCE_OFFICER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "EMERGENCY_WITHDRAWER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "GOVERNANCE_ADMIN_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "MIN_REDEMPTION_AMOUNT",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "OPERATIONS_MANAGER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "OPERATOR_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "PAUSE_GUARDIAN_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "RENT_ADMIN_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "SYSTEM_CONFIG_MANAGER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "UPGRADER_ROLE",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "UPGRADE_INTERFACE_VERSION",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "string",
           "name": "",
-          "type": "string",
-          "internalType": "string"
+          "type": "string"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "accessHub",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "contract IAccessHub",
           "name": "",
-          "type": "address",
-          "internalType": "contract IAccessHub"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        }
+      ],
       "name": "adjustGlobalAccountingMigrationTargets",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedOutstanding",
+          "type": "uint256"
+        }
+      ],
       "name": "adjustLegacyImportTargets",
-      "inputs": [
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
       "name": "allocateFunds",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "auctionBalances",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "availableBalances",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "clearLegacyImportStateBatch",
       "inputs": [
         {
+          "internalType": "uint256",
           "name": "maxTokens",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
+      "name": "clearLegacyImportStateBatch",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "collectedFees",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "manifestDigest",
+          "type": "bytes32"
+        }
+      ],
       "name": "commitGlobalAccountingMigrationManifest",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "manifestDigest",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "commitLegacyImportManifest",
       "inputs": [
         {
+          "internalType": "uint256",
           "name": "expectedTokenCount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "expectedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "bytes32",
           "name": "manifestDigest",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
+      "name": "commitLegacyImportManifest",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "complianceEnabled",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bool",
           "name": "",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "complianceRegistry",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "contract IComplianceRegistry",
           "name": "",
-          "type": "address",
-          "internalType": "contract IComplianceRegistry"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "configHub",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "contract IConfigHub",
           "name": "",
-          "type": "address",
-          "internalType": "contract IConfigHub"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
       "name": "depositAuctionFunds",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "emergencyWithdraw",
       "inputs": [
         {
+          "internalType": "address",
           "name": "token",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "uint256",
           "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "address",
           "name": "to",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
+      "name": "emergencyWithdraw",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "finalizeGlobalAccountingMigration",
-      "inputs": [],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "finalizeLegacyImport",
-      "inputs": [],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getAuctionBalance",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getAvailableBalance",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getCollectedFees",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "userTokenAmount",
+          "type": "uint256"
+        }
+      ],
       "name": "getCurrentRedeemQuote",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "userTokenAmount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "currentPrice",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "netRedemptionAmount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getFundingDetails",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "treasuryBalance",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "auctionBalance",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "totalBalance",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "getPaymentToken",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "address",
           "name": "",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "getPoolHealth",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "totalAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "contractBalance",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "utilizationRate",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "bool",
           "name": "isHealthy",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getRedeemableSnapshotState",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "totalAmount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "remainingAmount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "snapshotSupply",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "remainingSupply",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getSnapshotTokenPrice",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "getTokenPriceAndRedemption",
       "inputs": [
         {
+          "internalType": "address",
           "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "uint256",
           "name": "userTokenAmount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
+      "name": "getTokenPriceAndRedemption",
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "currentPrice",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
           "name": "netRedemptionAmount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getTotalRedeemableAmount",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "getTreasuryBalance",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "importLegacyPropertyBatch",
       "inputs": [
         {
-          "name": "items",
-          "type": "tuple[]",
-          "internalType": "struct RedemptionManager.LegacyPropertyImport[]",
           "components": [
             {
+              "internalType": "address",
               "name": "propertyToken",
-              "type": "address",
-              "internalType": "address"
+              "type": "address"
             },
             {
+              "internalType": "uint256",
               "name": "cumulativeTreasuryFunded",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "cumulativeAuctionFunded",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "carriedAvailableBalance",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "snapshotAmount",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "snapshotSupply",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "remainingAmount",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             },
             {
+              "internalType": "uint256",
               "name": "remainingSupply",
-              "type": "uint256",
-              "internalType": "uint256"
+              "type": "uint256"
             }
-          ]
+          ],
+          "internalType": "struct RedemptionManager.LegacyPropertyImport[]",
+          "name": "items",
+          "type": "tuple[]"
         }
       ],
+      "name": "importLegacyPropertyBatch",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "initialize",
       "inputs": [
         {
+          "internalType": "address",
           "name": "_accessHub",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "address",
           "name": "_configHub",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "address",
           "name": "_userRegistry",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
+      "name": "initialize",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "isRedeemableAmountSet",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "bool",
           "name": "",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "migrateGlobalAccountingBatch",
       "inputs": [
         {
+          "internalType": "address[]",
           "name": "propertyTokens",
-          "type": "address[]",
-          "internalType": "address[]"
+          "type": "address[]"
         }
       ],
+      "name": "migrateGlobalAccountingBatch",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "pause",
-      "inputs": [],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "paused",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bool",
           "name": "",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "paymentToken",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "address",
           "name": "",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "proxiableUUID",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "bytes32",
           "name": "",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "redeemTokens",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "redeemableAmountSet",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "bool",
           "name": "",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "remainingRedeemableAmount",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "remainingRedeemableSupply",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        }
+      ],
       "name": "reopenGlobalAccountingMigration",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedOutstanding",
+          "type": "uint256"
+        }
+      ],
       "name": "reopenLegacyImport",
-      "inputs": [
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "newAmount",
+          "type": "uint256"
+        }
+      ],
       "name": "resetRedeemableAmount",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "newAmount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "manifestDigest",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "reviewDigest",
+          "type": "bytes32"
+        }
+      ],
       "name": "sealGlobalAccountingMigration",
-      "inputs": [
-        {
-          "name": "manifestDigest",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        },
-        {
-          "name": "reviewDigest",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "manifestDigest",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "reviewDigest",
+          "type": "bytes32"
+        }
+      ],
       "name": "sealLegacyImport",
-      "inputs": [
-        {
-          "name": "manifestDigest",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        },
-        {
-          "name": "reviewDigest",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setComplianceEnabled",
       "inputs": [
         {
+          "internalType": "bool",
           "name": "_enabled",
-          "type": "bool",
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
+      "name": "setComplianceEnabled",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "setComplianceRegistry",
       "inputs": [
         {
+          "internalType": "address",
           "name": "_complianceRegistry",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
+      "name": "setComplianceRegistry",
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "newTimelock",
+          "type": "address"
+        }
+      ],
       "name": "setUpgradeTimelock",
-      "inputs": [
-        {
-          "name": "newTimelock",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        }
+      ],
       "name": "startGlobalAccountingMigration",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedOutstanding",
+          "type": "uint256"
+        }
+      ],
       "name": "startLegacyImport",
-      "inputs": [
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "syncTreasuryFromConfigHub",
-      "inputs": [],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "totalAllocatedBalance",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "totalOutstandingSnapshotAmount",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "totalRedeemableAmount",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "totalSnapshotAmount",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "treasury",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "address",
           "name": "",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "",
+          "type": "address"
+        }
+      ],
       "name": "treasuryBalances",
-      "inputs": [
-        {
-          "name": "",
-          "type": "address",
-          "internalType": "address"
-        }
-      ],
       "outputs": [
         {
+          "internalType": "uint256",
           "name": "",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "unpause",
-      "inputs": [],
       "outputs": [],
-      "stateMutability": "nonpayable"
+      "stateMutability": "nonpayable",
+      "type": "function"
     },
     {
-      "type": "function",
+      "inputs": [],
       "name": "upgradeTimelock",
-      "inputs": [],
       "outputs": [
         {
+          "internalType": "address",
           "name": "",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "upgradeToAndCall",
       "inputs": [
         {
+          "internalType": "address",
           "name": "newImplementation",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "internalType": "bytes",
           "name": "data",
-          "type": "bytes",
-          "internalType": "bytes"
+          "type": "bytes"
         }
       ],
+      "name": "upgradeToAndCall",
       "outputs": [],
-      "stateMutability": "payable"
+      "stateMutability": "payable",
+      "type": "function"
     },
     {
-      "type": "function",
-      "name": "userRegistry",
       "inputs": [],
+      "name": "userRegistry",
       "outputs": [
         {
+          "internalType": "contract IUserRegistry",
           "name": "",
-          "type": "address",
-          "internalType": "contract IUserRegistry"
+          "type": "address"
         }
       ],
-      "stateMutability": "view"
+      "stateMutability": "view",
+      "type": "function"
     },
     {
-      "type": "event",
-      "name": "AuctionFundsDeposited",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
-          "name": "amount",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "newAuctionBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "newTotalBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "depositor",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "AuctionFundsDeposited",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "ComplianceEnabledSet",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": false,
+          "internalType": "bool",
           "name": "enabled",
-          "type": "bool",
-          "indexed": false,
-          "internalType": "bool"
+          "type": "bool"
         }
       ],
-      "anonymous": false
+      "name": "ComplianceEnabledSet",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "ComplianceRegistrySet",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "complianceRegistry",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "ComplianceRegistrySet",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "ConfigHubMigrated",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "oldConfigHub",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "newConfigHub",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
-          "name": "caller",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "caller",
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "ConfigHubMigrated",
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "admin",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "ContractPaused",
-      "inputs": [
-        {
-          "name": "admin",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "admin",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "ContractUnpaused",
-      "inputs": [
-        {
-          "name": "admin",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "admin",
+          "type": "address"
+        }
+      ],
       "name": "EmergencyWithdraw",
-      "inputs": [
-        {
-          "name": "token",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "to",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "admin",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "FeePaid",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "payer",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "propertyToken",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "feeAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "FeePaid",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "FundsAllocated",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
-          "name": "amount",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "newBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "allocator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "allocator",
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "FundsAllocated",
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "totalAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "totalSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "GlobalAccountingMigrationFinalized",
-      "inputs": [
-        {
-          "name": "totalAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "totalSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "manifestDigest",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "GlobalAccountingMigrationManifestCommitted",
-      "inputs": [
-        {
-          "name": "round",
-          "type": "uint256",
-          "indexed": true,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "manifestDigest",
-          "type": "bytes32",
-          "indexed": true,
-          "internalType": "bytes32"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": false,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "GlobalAccountingMigrationReopened",
-      "inputs": [
-        {
-          "name": "round",
-          "type": "uint256",
-          "indexed": true,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "manifestDigest",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "reviewDigest",
+          "type": "bytes32"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "GlobalAccountingMigrationSealed",
-      "inputs": [
-        {
-          "name": "round",
-          "type": "uint256",
-          "indexed": true,
-          "internalType": "uint256"
-        },
-        {
-          "name": "manifestDigest",
-          "type": "bytes32",
-          "indexed": true,
-          "internalType": "bytes32"
-        },
-        {
-          "name": "reviewDigest",
-          "type": "bytes32",
-          "indexed": false,
-          "internalType": "bytes32"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "GlobalAccountingMigrationStarted",
-      "inputs": [
-        {
-          "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "GlobalAccountingMigrationTargetsAdjusted",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "round",
-          "type": "uint256",
           "indexed": true,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "accumulatedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "accumulatedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "GlobalAccountingMigrationTargetsAdjusted",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "GlobalAccountingTokenMigrated",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "allocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "snapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "GlobalAccountingTokenMigrated",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "GlobalRedemptionReduced",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "theoreticalAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "actualAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "scalingFactor",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "GlobalRedemptionReduced",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "Initialized",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": false,
+          "internalType": "uint64",
           "name": "version",
-          "type": "uint64",
-          "indexed": false,
-          "internalType": "uint64"
+          "type": "uint64"
         }
       ],
-      "anonymous": false
+      "name": "Initialized",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "LegacyImportFinalized",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "round",
-          "type": "uint256",
           "indexed": true,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "totalAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "totalSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "totalOutstandingSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "LegacyImportFinalized",
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedOutstandingAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "bytes32",
+          "name": "manifestDigest",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "LegacyImportManifestCommitted",
-      "inputs": [
-        {
-          "name": "round",
-          "type": "uint256",
-          "indexed": true,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstandingAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "manifestDigest",
-          "type": "bytes32",
-          "indexed": true,
-          "internalType": "bytes32"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": false,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedOutstandingAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "LegacyImportReopened",
-      "inputs": [
-        {
-          "name": "round",
-          "type": "uint256",
-          "indexed": true,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstandingAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "LegacyImportResetScheduled",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "round",
-          "type": "uint256",
           "indexed": true,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "trackedTokenCount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "LegacyImportResetScheduled",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "LegacyImportSealed",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "round",
-          "type": "uint256",
           "indexed": true,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
         },
         {
+          "indexed": true,
+          "internalType": "bytes32",
           "name": "manifestDigest",
-          "type": "bytes32",
-          "indexed": true,
-          "internalType": "bytes32"
+          "type": "bytes32"
         },
         {
+          "indexed": false,
+          "internalType": "bytes32",
           "name": "reviewDigest",
-          "type": "bytes32",
-          "indexed": false,
-          "internalType": "bytes32"
+          "type": "bytes32"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "LegacyImportSealed",
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedAllocatedBalance",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedSnapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "expectedOutstandingAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "LegacyImportStarted",
-      "inputs": [
-        {
-          "name": "round",
-          "type": "uint256",
-          "indexed": true,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstandingAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "LegacyImportStateBatchCleared",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "round",
-          "type": "uint256",
           "indexed": true,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "fromIndex",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "clearedCount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "remainingCount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "LegacyImportStateBatchCleared",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "LegacyImportTargetsAdjusted",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "round",
-          "type": "uint256",
           "indexed": true,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
         },
         {
-          "name": "expectedTokenCount",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "expectedAllocatedBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "expectedSnapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "expectedOutstandingAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "operator",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "operator",
+          "type": "address"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "LegacyImportTargetsAdjusted",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "LegacyPropertyImported",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "carriedAvailableBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "snapshotAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "remainingAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "snapshotSupply",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "remainingSupply",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "operator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "LegacyPropertyImported",
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "account",
+          "type": "address"
+        }
+      ],
       "name": "Paused",
-      "inputs": [
-        {
-          "name": "account",
-          "type": "address",
-          "indexed": false,
-          "internalType": "address"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "RedeemableAmountSet",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "totalAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "RedeemableAmountSet",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "RedeemableAmountUpdated",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "oldAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "newAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "RedeemableAmountUpdated",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "RedeemableSupplySnapshotSet",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "initialTotalSupply",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "contractHeldSupply",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "redeemableSupply",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "RedeemableSupplySnapshotSet",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "RedemptionAmountReduced",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "propertyToken",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "user",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "theoreticalAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "actualAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "RedemptionAmountReduced",
+      "type": "event"
     },
     {
-      "type": "event",
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "indexed": true,
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "tokenAmount",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "string",
+          "name": "reason",
+          "type": "string"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
       "name": "TokenBurnFallback",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "user",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "tokenAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        },
-        {
-          "name": "reason",
-          "type": "string",
-          "indexed": false,
-          "internalType": "string"
-        },
-        {
-          "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
-        }
-      ],
-      "anonymous": false
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "TokensRedeemed",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "user",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "propertyToken",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
-          "name": "tokenAmount",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "tokenAmount",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "grossPaymentAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "feeAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "netPaymentAmount",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "timestamp",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "TokensRedeemed",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "TreasuryFundsAllocated",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
           "indexed": true,
-          "internalType": "address"
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
         },
         {
-          "name": "amount",
-          "type": "uint256",
           "indexed": false,
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "newTreasuryBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "newTotalBalance",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "allocator",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": false,
+          "internalType": "uint256",
           "name": "timestamp",
-          "type": "uint256",
-          "indexed": false,
-          "internalType": "uint256"
+          "type": "uint256"
         }
       ],
-      "anonymous": false
+      "name": "TreasuryFundsAllocated",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "TreasuryUpdated",
+      "anonymous": false,
       "inputs": [
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "oldTreasury",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         },
         {
+          "indexed": true,
+          "internalType": "address",
           "name": "newTreasury",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
+          "type": "address"
         }
       ],
-      "anonymous": false
+      "name": "TreasuryUpdated",
+      "type": "event"
     },
     {
-      "type": "event",
-      "name": "Unpaused",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "account",
-          "type": "address",
           "indexed": false,
-          "internalType": "address"
-        }
-      ],
-      "anonymous": false
-    },
-    {
-      "type": "event",
-      "name": "UpgradeTimelockUpdated",
-      "inputs": [
-        {
-          "name": "previousTimelock",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        },
-        {
-          "name": "newTimelock",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        }
-      ],
-      "anonymous": false
-    },
-    {
-      "type": "event",
-      "name": "Upgraded",
-      "inputs": [
-        {
-          "name": "implementation",
-          "type": "address",
-          "indexed": true,
-          "internalType": "address"
-        }
-      ],
-      "anonymous": false
-    },
-    {
-      "type": "error",
-      "name": "AccessHubNotSet",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "AddressEmptyCode",
-      "inputs": [
-        {
-          "name": "target",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "AddressInsufficientBalance",
-      "inputs": [
-        {
+          "internalType": "address",
           "name": "account",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "Unpaused",
+      "type": "event"
     },
     {
-      "type": "error",
-      "name": "AmountExceedsAvailableBalance",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
+          "indexed": true,
+          "internalType": "address",
+          "name": "previousTimelock",
+          "type": "address"
         },
         {
-          "name": "requestedAmount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "availableAmount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "indexed": true,
+          "internalType": "address",
+          "name": "newTimelock",
+          "type": "address"
         }
-      ]
+      ],
+      "name": "UpgradeTimelockUpdated",
+      "type": "event"
     },
     {
-      "type": "error",
-      "name": "BurnFailed",
+      "anonymous": false,
       "inputs": [
         {
-          "name": "user",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "reason",
-          "type": "string",
-          "internalType": "string"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "ComplianceRejected",
-      "inputs": [
-        {
-          "name": "reason",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "ConfigHubNotSet",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "ConfigHubUnavailable",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "ConfigHubUnchanged",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "ERC1967InvalidImplementation",
-      "inputs": [
-        {
+          "indexed": true,
+          "internalType": "address",
           "name": "implementation",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "Upgraded",
+      "type": "event"
     },
     {
-      "type": "error",
-      "name": "ERC1967NonPayable",
-      "inputs": []
+      "inputs": [],
+      "name": "AccessHubNotSet",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "EmergencyWithdrawExceedsSurplus",
       "inputs": [
         {
-          "name": "token",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "requested",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "maxSurplus",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "address",
+          "name": "target",
+          "type": "address"
         }
-      ]
+      ],
+      "name": "AddressEmptyCode",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "EnforcedPause",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "ExpectedPause",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "FailedInnerCall",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "FundingTransferAmountMismatch",
       "inputs": [
         {
-          "name": "requested",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualReceived",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "address",
+          "name": "account",
+          "type": "address"
         }
-      ]
+      ],
+      "name": "AddressInsufficientBalance",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "GlobalAccountingMigrationAlreadyCompleted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationAlreadySealed",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationAlreadyStarted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationExpectedBelowAccumulated",
       "inputs": [
         {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "accumulatedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "accumulatedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationInProgress",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationManifestDigestMismatch",
-      "inputs": [
-        {
-          "name": "provided",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        },
-        {
-          "name": "expected",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationManifestDigestRequired",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationManifestMismatch",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "preparedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "preparedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationManifestNotPrepared",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationNotCompleted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationNotSealed",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationNotStarted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationReviewDigestRequired",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMigrationTotalsMismatch",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "GlobalAccountingMutationBlockedDuringMigration",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "GlobalInvariantViolation",
-      "inputs": [
-        {
-          "name": "totalAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "contractBalance",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "InsufficientContractBalance",
-      "inputs": [
-        {
-          "name": "available",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "required",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "InsufficientPropertyShare",
-      "inputs": [
-        {
+          "internalType": "address",
           "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
-          "name": "required",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "requestedAmount",
+          "type": "uint256"
         },
         {
-          "name": "available",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "availableAmount",
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "AmountExceedsAvailableBalance",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "InsufficientTokenBalance",
       "inputs": [
         {
+          "internalType": "address",
           "name": "user",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         },
         {
-          "name": "requested",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "available",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "InvalidAddress",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "InvalidConfigHub",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "InvalidContractAddress",
-      "inputs": [
-        {
-          "name": "contractAddress",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "contractType",
-          "type": "string",
-          "internalType": "string"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "InvalidInitialization",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "InvalidPropertyStatus",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "currentStatus",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "requiredStatus",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "InvalidTokenAmount",
-      "inputs": [
-        {
+          "internalType": "uint256",
           "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "KYCNotApproved",
-      "inputs": [
-        {
-          "name": "user",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportAlreadyCompleted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportAlreadySealed",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportAlreadyStarted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportBalanceMismatch",
-      "inputs": [
-        {
-          "name": "expectedBalance",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "uint256"
         },
         {
-          "name": "actualBalance",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportInProgress",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportInvalidBatchSize",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportInvalidSnapshotState",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportManifestDigestMismatch",
-      "inputs": [
-        {
-          "name": "provided",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        },
-        {
-          "name": "expected",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportManifestDigestRequired",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportManifestMismatch",
-      "inputs": [
-        {
-          "name": "expectedTokenCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "preparedTokenCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "preparedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "preparedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "preparedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportManifestNotPrepared",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportNotCompleted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportNotSealed",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportNotStarted",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportPropertyAlreadyProcessed",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "round",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportRemainingExceedsSnapshot",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "remainingAmount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "snapshotAmount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "remainingSupply",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "snapshotSupply",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportResetInProgress",
-      "inputs": [
-        {
-          "name": "clearedCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "totalCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportResetNotInProgress",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportReviewDigestRequired",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportTokenCountMismatch",
-      "inputs": [
-        {
-          "name": "expectedCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualCount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "LegacyImportTotalsMismatch",
-      "inputs": [
-        {
-          "name": "expectedAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualAllocated",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualSnapshot",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "expectedOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "actualOutstanding",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "MissingRole",
-      "inputs": [
-        {
-          "name": "role",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        },
-        {
-          "name": "caller",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "NotAdmin",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "NotEmergencyAdmin",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "NotInitializing",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "NotUpgrader",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "PaymentTokenRotationNotAllowed",
-      "inputs": [
-        {
-          "name": "oldToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "newToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "PropertyStatusUpdateFailed",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "newStatus",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "PropertyTokenCallFailed",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
+          "internalType": "string",
           "name": "reason",
-          "type": "string",
-          "internalType": "string"
+          "type": "string"
         }
-      ]
+      ],
+      "name": "BurnFailed",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "RedeemableAmountNotSet",
       "inputs": [
         {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
+          "internalType": "bytes32",
+          "name": "reason",
+          "type": "bytes32"
         }
-      ]
+      ],
+      "name": "ComplianceRejected",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "RedemptionAmountTooSmall",
+      "inputs": [],
+      "name": "ConfigHubNotSet",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ConfigHubUnavailable",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ConfigHubUnchanged",
+      "type": "error"
+    },
+    {
       "inputs": [
         {
-          "name": "grossPayment",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "minPayment",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "address",
+          "name": "implementation",
+          "type": "address"
         }
-      ]
+      ],
+      "name": "ERC1967InvalidImplementation",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "RedemptionFrozenDueToGlobalDeficit",
+      "inputs": [],
+      "name": "ERC1967NonPayable",
+      "type": "error"
+    },
+    {
       "inputs": [
         {
-          "name": "contractBalance",
-          "type": "uint256",
-          "internalType": "uint256"
-        },
-        {
-          "name": "outstandingAmount",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "ReentrancyGuardReentrantCall",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "SafeERC20FailedOperation",
-      "inputs": [
-        {
+          "internalType": "address",
           "name": "token",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "SnapshotExceedsContractBalance",
-      "inputs": [
-        {
-          "name": "totalSnapshots",
-          "type": "uint256",
-          "internalType": "uint256"
+          "type": "address"
         },
         {
-          "name": "contractBalance",
-          "type": "uint256",
-          "internalType": "uint256"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "TimelockNotSet",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "TimelockZeroAddress",
-      "inputs": []
-    },
-    {
-      "type": "error",
-      "name": "TransferFailed",
-      "inputs": [
-        {
-          "name": "from",
-          "type": "address",
-          "internalType": "address"
+          "internalType": "uint256",
+          "name": "requested",
+          "type": "uint256"
         },
         {
-          "name": "to",
-          "type": "address",
-          "internalType": "address"
-        },
-        {
-          "name": "amount",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "maxSurplus",
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "EmergencyWithdrawExceedsSurplus",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UUPSUnauthorizedCallContext",
-      "inputs": []
+      "inputs": [],
+      "name": "EnforcedPause",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UUPSUnsupportedProxiableUUID",
+      "inputs": [],
+      "name": "ExpectedPause",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "FailedInnerCall",
+      "type": "error"
+    },
+    {
       "inputs": [
         {
-          "name": "slot",
-          "type": "bytes32",
-          "internalType": "bytes32"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "UnauthorizedTimelock",
-      "inputs": [
-        {
-          "name": "caller",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
-    },
-    {
-      "type": "error",
-      "name": "UpgradeTimelockCodehashMismatch",
-      "inputs": [
-        {
-          "name": "candidate",
-          "type": "address",
-          "internalType": "address"
+          "internalType": "uint256",
+          "name": "requested",
+          "type": "uint256"
         },
         {
-          "name": "actual",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "internalType": "uint256",
+          "name": "actualReceived",
+          "type": "uint256"
+        }
+      ],
+      "name": "FundingTransferAmountMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationAlreadyCompleted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationAlreadySealed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationAlreadyStarted",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
         },
         {
+          "internalType": "uint256",
+          "name": "accumulatedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "accumulatedSnapshot",
+          "type": "uint256"
+        }
+      ],
+      "name": "GlobalAccountingMigrationExpectedBelowAccumulated",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationInProgress",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "provided",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
           "name": "expected",
-          "type": "bytes32",
-          "internalType": "bytes32"
+          "type": "bytes32"
         }
-      ]
+      ],
+      "name": "GlobalAccountingMigrationManifestDigestMismatch",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UpgradeTimelockDelayOutOfRange",
+      "inputs": [],
+      "name": "GlobalAccountingMigrationManifestDigestRequired",
+      "type": "error"
+    },
+    {
       "inputs": [
         {
-          "name": "providedDelay",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
         },
         {
-          "name": "minAllowed",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "preparedAllocated",
+          "type": "uint256"
         },
         {
-          "name": "maxAllowed",
-          "type": "uint256",
-          "internalType": "uint256"
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "preparedSnapshot",
+          "type": "uint256"
         }
-      ]
+      ],
+      "name": "GlobalAccountingMigrationManifestMismatch",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UpgradeTimelockDelayReadFailed",
-      "inputs": [
-        {
-          "name": "timelock",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
+      "inputs": [],
+      "name": "GlobalAccountingMigrationManifestNotPrepared",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UpgradeTimelockMustBeContract",
+      "inputs": [],
+      "name": "GlobalAccountingMigrationNotCompleted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationNotSealed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationNotStarted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMigrationReviewDigestRequired",
+      "type": "error"
+    },
+    {
       "inputs": [
         {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualSnapshot",
+          "type": "uint256"
+        }
+      ],
+      "name": "GlobalAccountingMigrationTotalsMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "GlobalAccountingMutationBlockedDuringMigration",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "totalAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "contractBalance",
+          "type": "uint256"
+        }
+      ],
+      "name": "GlobalInvariantViolation",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "available",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "required",
+          "type": "uint256"
+        }
+      ],
+      "name": "InsufficientContractBalance",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "required",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "available",
+          "type": "uint256"
+        }
+      ],
+      "name": "InsufficientPropertyShare",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "requested",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "available",
+          "type": "uint256"
+        }
+      ],
+      "name": "InsufficientTokenBalance",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidAddress",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidConfigHub",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "contractAddress",
+          "type": "address"
+        },
+        {
+          "internalType": "string",
+          "name": "contractType",
+          "type": "string"
+        }
+      ],
+      "name": "InvalidContractAddress",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "InvalidInitialization",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "currentStatus",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "requiredStatus",
+          "type": "uint256"
+        }
+      ],
+      "name": "InvalidPropertyStatus",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "InvalidTokenAmount",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "user",
+          "type": "address"
+        }
+      ],
+      "name": "KYCNotApproved",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportAlreadyCompleted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportAlreadySealed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportAlreadyStarted",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedBalance",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualBalance",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportBalanceMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportInProgress",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportInvalidBatchSize",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
+      "name": "LegacyImportInvalidSnapshotState",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "provided",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "expected",
+          "type": "bytes32"
+        }
+      ],
+      "name": "LegacyImportManifestDigestMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportManifestDigestRequired",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "preparedTokenCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "preparedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "preparedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedOutstanding",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "preparedOutstanding",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportManifestMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportManifestNotPrepared",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportNotCompleted",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportNotSealed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportNotStarted",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "round",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportPropertyAlreadyProcessed",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "remainingAmount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "snapshotAmount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "remainingSupply",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "snapshotSupply",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportRemainingExceedsSnapshot",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "clearedCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "totalCount",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportResetInProgress",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportResetNotInProgress",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "LegacyImportReviewDigestRequired",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedCount",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualCount",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportTokenCountMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "expectedAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualAllocated",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualSnapshot",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "expectedOutstanding",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "actualOutstanding",
+          "type": "uint256"
+        }
+      ],
+      "name": "LegacyImportTotalsMismatch",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "role",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "address",
+          "name": "caller",
+          "type": "address"
+        }
+      ],
+      "name": "MissingRole",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotAdmin",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotEmergencyAdmin",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotInitializing",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "NotUpgrader",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "oldToken",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "newToken",
+          "type": "address"
+        }
+      ],
+      "name": "PaymentTokenRotationNotAllowed",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "newStatus",
+          "type": "uint256"
+        }
+      ],
+      "name": "PropertyStatusUpdateFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        },
+        {
+          "internalType": "string",
+          "name": "reason",
+          "type": "string"
+        }
+      ],
+      "name": "PropertyTokenCallFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
+      "name": "RedeemableAmountNotSet",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "grossPayment",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "minPayment",
+          "type": "uint256"
+        }
+      ],
+      "name": "RedemptionAmountTooSmall",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "contractBalance",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "outstandingAmount",
+          "type": "uint256"
+        }
+      ],
+      "name": "RedemptionFrozenDueToGlobalDeficit",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "ReentrancyGuardReentrantCall",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "token",
+          "type": "address"
+        }
+      ],
+      "name": "SafeERC20FailedOperation",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "totalSnapshots",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "contractBalance",
+          "type": "uint256"
+        }
+      ],
+      "name": "SnapshotExceedsContractBalance",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TimelockNotSet",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "TimelockZeroAddress",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "from",
+          "type": "address"
+        },
+        {
+          "internalType": "address",
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "amount",
+          "type": "uint256"
+        }
+      ],
+      "name": "TransferFailed",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "UUPSUnauthorizedCallContext",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "slot",
+          "type": "bytes32"
+        }
+      ],
+      "name": "UUPSUnsupportedProxiableUUID",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "caller",
+          "type": "address"
+        }
+      ],
+      "name": "UnauthorizedTimelock",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
           "name": "candidate",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "actual",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "expected",
+          "type": "bytes32"
         }
-      ]
+      ],
+      "name": "UpgradeTimelockCodehashMismatch",
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "UpgradeTimelockNotStandard",
       "inputs": [
         {
+          "internalType": "uint256",
+          "name": "providedDelay",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "minAllowed",
+          "type": "uint256"
+        },
+        {
+          "internalType": "uint256",
+          "name": "maxAllowed",
+          "type": "uint256"
+        }
+      ],
+      "name": "UpgradeTimelockDelayOutOfRange",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
           "name": "timelock",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "UpgradeTimelockDelayReadFailed",
+      "type": "error"
     },
     {
-      "type": "error",
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "candidate",
+          "type": "address"
+        }
+      ],
+      "name": "UpgradeTimelockMustBeContract",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "timelock",
+          "type": "address"
+        }
+      ],
+      "name": "UpgradeTimelockNotStandard",
+      "type": "error"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "propertyToken",
+          "type": "address"
+        }
+      ],
       "name": "ZeroInitialTotalSupply",
-      "inputs": [
-        {
-          "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
-        }
-      ]
+      "type": "error"
     },
     {
-      "type": "error",
-      "name": "ZeroRedeemableSupply",
       "inputs": [
         {
+          "internalType": "address",
           "name": "propertyToken",
-          "type": "address",
-          "internalType": "address"
+          "type": "address"
         }
-      ]
+      ],
+      "name": "ZeroRedeemableSupply",
+      "type": "error"
     }
-  ]
+  ],
+  "contractName": "RedemptionManager",
+  "exportedAt": "2026-06-18T11:40:17Z",
+  "exportedFrom": "e1a2937",
+  "version": "0.0.0"
 }
