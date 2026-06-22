@@ -41,6 +41,18 @@
       "proxy": true,
       "proxyType": "uups"
     },
+    "MockUSDT": {
+      "address": "0xdfdc08af8991bcfdb9914960e6fd23c99080ee6f",
+      "proxy": false
+    },
+    "PropertyCodeGenerator": {
+      "address": "0xbd3a76d9240b2941aecee25589be801a36f5743b",
+      "proxy": false
+    },
+    "PropertyToken": {
+      "address": "0x31ca91455a5cec95d1cd038b888c33fa263623da",
+      "proxy": false
+    },
     "PropertyTokenFactory": {
       "address": "0xa31f1e608c93682b1560d116622890194d812dd9",
       "deployedAt": "2026-06-18T11:40:17Z",
@@ -77,6 +89,10 @@
       "implementation": "0x82b389350777bbdffe4c673f428aafa5c7e48832",
       "proxy": true,
       "proxyType": "uups"
+    },
+    "RwaTimelockController": {
+      "address": "0xfb2fe38eda4bfdb262e6913c2e466e139ec47536",
+      "proxy": false
     },
     "TradeContract": {
       "address": "0x2e8043e99755e7e1fd88cdb2f556035f95c8f490",
