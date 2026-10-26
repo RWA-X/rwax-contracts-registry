@@ -35,8 +35,110 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 ));
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// src/deployments/op-mainnet-test/10.json
+// src/deployments/op-mainnet-dub/10.json
 var require__ = __commonJS({
+  "src/deployments/op-mainnet-dub/10.json"(exports2, module2) {
+    module2.exports = {
+      chainId: 10,
+      contracts: {
+        AccessHub: {
+          address: "0x7dc6d0c0c6c3a9c43092f7c6e79dc35e96c5d77b",
+          implementation: "0x8d73b5621761fc99fdc6c5db48ea15c4703a0ac4",
+          proxy: true,
+          proxyType: "uups"
+        },
+        ClaimRegistry: {
+          address: "0x924db7566ab69ee0f8b112843d49c6d864c1979d",
+          implementation: "0x5b0762c66549803c2d874a4804b6e972dd0a6d2e",
+          proxy: true,
+          proxyType: "uups"
+        },
+        ComplianceRegistry: {
+          address: "0xc880b30e7c00cec5bc7430a16b508ce13ad87ef8",
+          implementation: "0x298fb0c61a452982a81c3dec8b19a135be3b71ea",
+          proxy: true,
+          proxyType: "uups"
+        },
+        ConfigHub: {
+          address: "0x8e030f50694f665ce5f2dc85e06058fb0c435d29",
+          implementation: "0x60d1f164da16cb3ec50e07faf05929f813e3675b",
+          proxy: true,
+          proxyType: "uups"
+        },
+        InsuranceClaimStrategy: {
+          address: "0xce655405b41cb16f4ab23f980d1b4ee64cafe7d9",
+          implementation: "0x6ea21308efff9c55e8209ed9642d8fb92088caef",
+          proxy: true,
+          proxyType: "uups"
+        },
+        MockUSDT: {
+          address: "0xcb84d009a6544df836bd9ae0db0a522f57501277",
+          proxy: false
+        },
+        PropertyCodeGenerator: {
+          address: "0x82b0aa74fe579bc8e4f19e6d95864b266351e640",
+          proxy: false
+        },
+        PropertyToken: {
+          address: "0x211e6bc7c2e8414c4df7a4a6ada9f5e9dde84cc8",
+          proxy: false
+        },
+        RedemptionManager: {
+          address: "0xc17c337326e85856a1e3b27d064bd9c61eac9538",
+          implementation: "0x135989a25f789bd6d3edd144ffe6ebbfbeaf039d",
+          proxy: true,
+          proxyType: "uups"
+        },
+        RedemptionStrategy: {
+          address: "0xa80aebec4e248adacdd7ba79437297e06a3cfa1f",
+          implementation: "0xc647b982dd54c3f83f1f92e26c590db6800e4e45",
+          proxy: true,
+          proxyType: "uups"
+        },
+        RentCustodyContract: {
+          address: "0x24f58df69e6c67fc46d1d1252b29f5a13fa926d1",
+          implementation: "0x3d44884b85775e2ff5f87f5e778acd755ee02536",
+          proxy: true,
+          proxyType: "uups"
+        },
+        RwaTimelockController: {
+          address: "0x0ce89ab000f49e7aba8e072d3ba89aaeb4979cb3",
+          proxy: false
+        },
+        TradeContract: {
+          address: "0x6a2b8098033cf3e4618a0118966df347a039450a",
+          implementation: "0xb2b9e1d426762f8443930ab7910bf75e0d527bb0",
+          proxy: true,
+          proxyType: "uups"
+        },
+        Treasury: {
+          address: "0x2937e0fdbd1eb42d491b977c2dcd5995483c0c74",
+          implementation: "0x296e8083c1e72d0af9a8b927e58ab11e1ac8c1ab",
+          proxy: true,
+          proxyType: "uups"
+        },
+        UserRegistry: {
+          address: "0x074fd3f9bf7d3e17d14023ed125cb959014c6dfd",
+          implementation: "0x92ea6ed4ed6ba15ba4a5053674d268257dfdc0cb",
+          proxy: true,
+          proxyType: "uups"
+        }
+      },
+      deployer: "",
+      environment: "op-mainnet-dub",
+      nativeCurrency: {
+        decimals: 18,
+        name: "Ether",
+        symbol: "ETH"
+      },
+      network: "op-mainnet-dub",
+      paymentTokens: "USDT"
+    };
+  }
+});
+
+// src/deployments/op-mainnet-test/10.json
+var require__2 = __commonJS({
   "src/deployments/op-mainnet-test/10.json"(exports2, module2) {
     module2.exports = {
       chainId: 10,
@@ -175,7 +277,7 @@ var require__ = __commonJS({
 });
 
 // src/deployments/op-mainnet/10.json
-var require__2 = __commonJS({
+var require__3 = __commonJS({
   "src/deployments/op-mainnet/10.json"(exports2, module2) {
     module2.exports = {
       network: "op-mainnet",
@@ -275,7 +377,7 @@ var require__2 = __commonJS({
 });
 
 // src/deployments/production/10.json
-var require__3 = __commonJS({
+var require__4 = __commonJS({
   "src/deployments/production/10.json"(exports2, module2) {
     module2.exports = {
       network: "op-mainnet",
@@ -20873,9 +20975,10 @@ module.exports = __toCommonJS(index_exports);
 
 // import("../deployments/**/*/**/*.json") in src/helpers/getContract.ts
 var globImport_deployments_json = __glob({
-  "../deployments/op-mainnet-test/10.json": () => Promise.resolve().then(() => __toESM(require__())),
-  "../deployments/op-mainnet/10.json": () => Promise.resolve().then(() => __toESM(require__2())),
-  "../deployments/production/10.json": () => Promise.resolve().then(() => __toESM(require__3()))
+  "../deployments/op-mainnet-dub/10.json": () => Promise.resolve().then(() => __toESM(require__())),
+  "../deployments/op-mainnet-test/10.json": () => Promise.resolve().then(() => __toESM(require__2())),
+  "../deployments/op-mainnet/10.json": () => Promise.resolve().then(() => __toESM(require__3())),
+  "../deployments/production/10.json": () => Promise.resolve().then(() => __toESM(require__4()))
 });
 
 // import("../abi/**/*.json") in src/helpers/getContract.ts
