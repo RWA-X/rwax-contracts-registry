@@ -33,11 +33,18 @@
     },
     "MockUSDT": {
       "address": "0xcb84d009a6544df836bd9ae0db0a522f57501277",
-      "proxy": false
+      "proxy": false,
+      "notes": "Mock USDT used as payment token for this deployment"
     },
     "PropertyCodeGenerator": {
       "address": "0x82b0aa74fe579bc8e4f19e6d95864b266351e640",
       "proxy": false
+    },
+    "PropertyTokenFactory": {
+      "address": "0xB6508f9198bb4DF0d13e809CdC8D8c224A4da8F7",
+      "implementation": "0x68e4920172765bc20E50b0F752802d4F83B55113",
+      "proxy": true,
+      "proxyType": "uups"
     },
     "PropertyToken": {
       "address": "0x211e6bc7c2e8414c4df7a4a6ada9f5e9dde84cc8",
