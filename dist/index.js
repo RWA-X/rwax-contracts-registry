@@ -7841,27 +7841,46 @@ var require_PropertyTokenFactory = __commonJS({
           inputs: [
             {
               internalType: "address",
-              name: "_userRegistry",
+              name: "account",
+              type: "address"
+            }
+          ],
+          name: "hasUpgraderRole",
+          outputs: [
+            {
+              internalType: "bool",
+              name: "",
+              type: "bool"
+            }
+          ],
+          stateMutability: "view",
+          type: "function"
+        },
+        {
+          inputs: [
+            {
+              internalType: "address",
+              name: "userRegistry_",
               type: "address"
             },
             {
               internalType: "address",
-              name: "_accessHub",
+              name: "accessHub_",
               type: "address"
             },
             {
               internalType: "address",
-              name: "_configHub",
+              name: "configHub_",
               type: "address"
             },
             {
               internalType: "address",
-              name: "_redemptionContract",
+              name: "redemptionContract_",
               type: "address"
             },
             {
               internalType: "address",
-              name: "_propertyTokenImplementation",
+              name: "propertyTokenImplementation_",
               type: "address"
             }
           ],
@@ -8097,7 +8116,7 @@ var require_PropertyTokenFactory = __commonJS({
           inputs: [
             {
               internalType: "address",
-              name: "_rwaExchange",
+              name: "rwaExchange_",
               type: "address"
             }
           ],
@@ -8278,7 +8297,7 @@ var require_PropertyTokenFactory = __commonJS({
           inputs: [
             {
               internalType: "string",
-              name: "propertyCode",
+              name: "",
               type: "string"
             }
           ],
@@ -8722,51 +8741,13 @@ var require_PropertyTokenFactory = __commonJS({
           type: "error"
         },
         {
-          inputs: [
-            {
-              internalType: "string",
-              name: "field",
-              type: "string"
-            }
-          ],
-          name: "EmptyInput",
-          type: "error"
-        },
-        {
           inputs: [],
           name: "FailedInnerCall",
           type: "error"
         },
         {
-          inputs: [
-            {
-              internalType: "string",
-              name: "field",
-              type: "string"
-            },
-            {
-              internalType: "uint256",
-              name: "maxLength",
-              type: "uint256"
-            }
-          ],
-          name: "InputTooLong",
-          type: "error"
-        },
-        {
           inputs: [],
           name: "InvalidAmount",
-          type: "error"
-        },
-        {
-          inputs: [
-            {
-              internalType: "string",
-              name: "code",
-              type: "string"
-            }
-          ],
-          name: "InvalidCityCode",
           type: "error"
         },
         {
@@ -8780,17 +8761,6 @@ var require_PropertyTokenFactory = __commonJS({
           type: "error"
         },
         {
-          inputs: [
-            {
-              internalType: "string",
-              name: "code",
-              type: "string"
-            }
-          ],
-          name: "InvalidCountryCode",
-          type: "error"
-        },
-        {
           inputs: [],
           name: "InvalidInitialization",
           type: "error"
@@ -8798,17 +8768,6 @@ var require_PropertyTokenFactory = __commonJS({
         {
           inputs: [],
           name: "InvalidName",
-          type: "error"
-        },
-        {
-          inputs: [
-            {
-              internalType: "string",
-              name: "code",
-              type: "string"
-            }
-          ],
-          name: "InvalidPropertyType",
           type: "error"
         },
         {
@@ -8972,11 +8931,6 @@ var require_PropertyTokenFactory = __commonJS({
         {
           inputs: [],
           name: "ServerIdBackfillAlreadyCompleted",
-          type: "error"
-        },
-        {
-          inputs: [],
-          name: "ServerIdMustBe10Characters",
           type: "error"
         },
         {
@@ -9259,9 +9213,7 @@ var require_PropertyTokenFactory = __commonJS({
           type: "error"
         }
       ],
-      contractName: "PropertyTokenFactory",
-      exportedAt: "2026-06-18T11:23:00Z",
-      exportedFrom: "e1a2937",
+      contractName: "PropertyTokenFactoryBscCompat",
       version: "0.0.0"
     };
   }

@@ -760,14 +760,14 @@ var abi$d = [
 	}
 ];
 var contractName$d = "AccessHub";
-var exportedAt$d = "2026-06-18T11:40:17Z";
-var exportedFrom$d = "e1a2937";
+var exportedAt$c = "2026-06-18T11:40:17Z";
+var exportedFrom$c = "e1a2937";
 var version$d = "0.0.0";
 var AccessHub = {
 	abi: abi$d,
 	contractName: contractName$d,
-	exportedAt: exportedAt$d,
-	exportedFrom: exportedFrom$d,
+	exportedAt: exportedAt$c,
+	exportedFrom: exportedFrom$c,
 	version: version$d
 };
 
@@ -2083,14 +2083,14 @@ var abi$c = [
 	}
 ];
 var contractName$c = "ConfigHub";
-var exportedAt$c = "2026-06-18T11:40:17Z";
-var exportedFrom$c = "e1a2937";
+var exportedAt$b = "2026-06-18T11:40:17Z";
+var exportedFrom$b = "e1a2937";
 var version$c = "0.0.0";
 var ConfigHub = {
 	abi: abi$c,
 	contractName: contractName$c,
-	exportedAt: exportedAt$c,
-	exportedFrom: exportedFrom$c,
+	exportedAt: exportedAt$b,
+	exportedFrom: exportedFrom$b,
 	version: version$c
 };
 
@@ -3123,14 +3123,14 @@ var abi$b = [
 	}
 ];
 var contractName$b = "UserRegistry";
-var exportedAt$b = "2026-06-18T11:40:17Z";
-var exportedFrom$b = "e1a2937";
+var exportedAt$a = "2026-06-18T11:40:17Z";
+var exportedFrom$a = "e1a2937";
 var version$b = "0.0.0";
 var UserRegistry = {
 	abi: abi$b,
 	contractName: contractName$b,
-	exportedAt: exportedAt$b,
-	exportedFrom: exportedFrom$b,
+	exportedAt: exportedAt$a,
+	exportedFrom: exportedFrom$a,
 	version: version$b
 };
 
@@ -4167,14 +4167,14 @@ var abi$a = [
 	}
 ];
 var contractName$a = "ComplianceRegistry";
-var exportedAt$a = "2026-06-18T11:40:17Z";
-var exportedFrom$a = "e1a2937";
+var exportedAt$9 = "2026-06-18T11:40:17Z";
+var exportedFrom$9 = "e1a2937";
 var version$a = "0.0.0";
 var ComplianceRegistry = {
 	abi: abi$a,
 	contractName: contractName$a,
-	exportedAt: exportedAt$a,
-	exportedFrom: exportedFrom$a,
+	exportedAt: exportedAt$9,
+	exportedFrom: exportedFrom$9,
 	version: version$a
 };
 
@@ -4989,14 +4989,14 @@ var abi$9 = [
 	}
 ];
 var contractName$9 = "ClaimRegistry";
-var exportedAt$9 = "2026-06-18T11:40:17Z";
-var exportedFrom$9 = "e1a2937";
+var exportedAt$8 = "2026-06-18T11:40:17Z";
+var exportedFrom$8 = "e1a2937";
 var version$9 = "0.0.0";
 var ClaimRegistry = {
 	abi: abi$9,
 	contractName: contractName$9,
-	exportedAt: exportedAt$9,
-	exportedFrom: exportedFrom$9,
+	exportedAt: exportedAt$8,
+	exportedFrom: exportedFrom$8,
 	version: version$9
 };
 
@@ -6697,14 +6697,14 @@ var abi$8 = [
 	}
 ];
 var contractName$8 = "Treasury";
-var exportedAt$8 = "2026-06-18T11:40:17Z";
-var exportedFrom$8 = "e1a2937";
+var exportedAt$7 = "2026-06-18T11:40:17Z";
+var exportedFrom$7 = "e1a2937";
 var version$8 = "0.0.0";
 var Treasury = {
 	abi: abi$8,
 	contractName: contractName$8,
-	exportedAt: exportedAt$8,
-	exportedFrom: exportedFrom$8,
+	exportedAt: exportedAt$7,
+	exportedFrom: exportedFrom$7,
 	version: version$8
 };
 
@@ -10406,14 +10406,14 @@ var abi$7 = [
 	}
 ];
 var contractName$7 = "RedemptionManager";
-var exportedAt$7 = "2026-06-18T11:40:17Z";
-var exportedFrom$7 = "e1a2937";
+var exportedAt$6 = "2026-06-18T11:40:17Z";
+var exportedFrom$6 = "e1a2937";
 var version$7 = "0.0.0";
 var RedemptionManager = {
 	abi: abi$7,
 	contractName: contractName$7,
-	exportedAt: exportedAt$7,
-	exportedFrom: exportedFrom$7,
+	exportedAt: exportedAt$6,
+	exportedFrom: exportedFrom$6,
 	version: version$7
 };
 
@@ -11392,14 +11392,14 @@ var abi$6 = [
 	}
 ];
 var contractName$6 = "RedemptionStrategy";
-var exportedAt$6 = "2026-06-18T11:40:17Z";
-var exportedFrom$6 = "e1a2937";
+var exportedAt$5 = "2026-06-18T11:40:17Z";
+var exportedFrom$5 = "e1a2937";
 var version$6 = "0.0.0";
 var RedemptionStrategy = {
 	abi: abi$6,
 	contractName: contractName$6,
-	exportedAt: exportedAt$6,
-	exportedFrom: exportedFrom$6,
+	exportedAt: exportedAt$5,
+	exportedFrom: exportedFrom$5,
 	version: version$6
 };
 
@@ -14138,14 +14138,14 @@ var abi$5 = [
 	}
 ];
 var contractName$5 = "TradeContract";
-var exportedAt$5 = "2026-06-18T11:40:17Z";
-var exportedFrom$5 = "e1a2937";
+var exportedAt$4 = "2026-06-18T11:40:17Z";
+var exportedFrom$4 = "e1a2937";
 var version$5 = "0.0.0";
 var TradeContract = {
 	abi: abi$5,
 	contractName: contractName$5,
-	exportedAt: exportedAt$5,
-	exportedFrom: exportedFrom$5,
+	exportedAt: exportedAt$4,
+	exportedFrom: exportedFrom$4,
 	version: version$5
 };
 
@@ -16471,14 +16471,14 @@ var abi$4 = [
 	}
 ];
 var contractName$4 = "PropertyToken";
-var exportedAt$4 = "2026-06-18T11:40:17Z";
-var exportedFrom$4 = "e1a2937";
+var exportedAt$3 = "2026-06-18T11:40:17Z";
+var exportedFrom$3 = "e1a2937";
 var version$4 = "0.0.0";
 var PropertyToken = {
 	abi: abi$4,
 	contractName: contractName$4,
-	exportedAt: exportedAt$4,
-	exportedFrom: exportedFrom$4,
+	exportedAt: exportedAt$3,
+	exportedFrom: exportedFrom$3,
 	version: version$4
 };
 
@@ -16902,27 +16902,46 @@ var abi$3 = [
 		inputs: [
 			{
 				internalType: "address",
-				name: "_userRegistry",
+				name: "account",
+				type: "address"
+			}
+		],
+		name: "hasUpgraderRole",
+		outputs: [
+			{
+				internalType: "bool",
+				name: "",
+				type: "bool"
+			}
+		],
+		stateMutability: "view",
+		type: "function"
+	},
+	{
+		inputs: [
+			{
+				internalType: "address",
+				name: "userRegistry_",
 				type: "address"
 			},
 			{
 				internalType: "address",
-				name: "_accessHub",
+				name: "accessHub_",
 				type: "address"
 			},
 			{
 				internalType: "address",
-				name: "_configHub",
+				name: "configHub_",
 				type: "address"
 			},
 			{
 				internalType: "address",
-				name: "_redemptionContract",
+				name: "redemptionContract_",
 				type: "address"
 			},
 			{
 				internalType: "address",
-				name: "_propertyTokenImplementation",
+				name: "propertyTokenImplementation_",
 				type: "address"
 			}
 		],
@@ -17171,7 +17190,7 @@ var abi$3 = [
 		inputs: [
 			{
 				internalType: "address",
-				name: "_rwaExchange",
+				name: "rwaExchange_",
 				type: "address"
 			}
 		],
@@ -17364,7 +17383,7 @@ var abi$3 = [
 		inputs: [
 			{
 				internalType: "string",
-				name: "propertyCode",
+				name: "",
 				type: "string"
 			}
 		],
@@ -17815,52 +17834,14 @@ var abi$3 = [
 	},
 	{
 		inputs: [
-			{
-				internalType: "string",
-				name: "field",
-				type: "string"
-			}
-		],
-		name: "EmptyInput",
-		type: "error"
-	},
-	{
-		inputs: [
 		],
 		name: "FailedInnerCall",
 		type: "error"
 	},
 	{
 		inputs: [
-			{
-				internalType: "string",
-				name: "field",
-				type: "string"
-			},
-			{
-				internalType: "uint256",
-				name: "maxLength",
-				type: "uint256"
-			}
-		],
-		name: "InputTooLong",
-		type: "error"
-	},
-	{
-		inputs: [
 		],
 		name: "InvalidAmount",
-		type: "error"
-	},
-	{
-		inputs: [
-			{
-				internalType: "string",
-				name: "code",
-				type: "string"
-			}
-		],
-		name: "InvalidCityCode",
 		type: "error"
 	},
 	{
@@ -17877,17 +17858,6 @@ var abi$3 = [
 	},
 	{
 		inputs: [
-			{
-				internalType: "string",
-				name: "code",
-				type: "string"
-			}
-		],
-		name: "InvalidCountryCode",
-		type: "error"
-	},
-	{
-		inputs: [
 		],
 		name: "InvalidInitialization",
 		type: "error"
@@ -17896,17 +17866,6 @@ var abi$3 = [
 		inputs: [
 		],
 		name: "InvalidName",
-		type: "error"
-	},
-	{
-		inputs: [
-			{
-				internalType: "string",
-				name: "code",
-				type: "string"
-			}
-		],
-		name: "InvalidPropertyType",
 		type: "error"
 	},
 	{
@@ -18080,12 +18039,6 @@ var abi$3 = [
 		inputs: [
 		],
 		name: "ServerIdBackfillAlreadyCompleted",
-		type: "error"
-	},
-	{
-		inputs: [
-		],
-		name: "ServerIdMustBe10Characters",
 		type: "error"
 	},
 	{
@@ -18379,15 +18332,11 @@ var abi$3 = [
 		type: "error"
 	}
 ];
-var contractName$3 = "PropertyTokenFactory";
-var exportedAt$3 = "2026-06-18T11:23:00Z";
-var exportedFrom$3 = "e1a2937";
+var contractName$3 = "PropertyTokenFactoryBscCompat";
 var version$3 = "0.0.0";
 var PropertyTokenFactory = {
 	abi: abi$3,
 	contractName: contractName$3,
-	exportedAt: exportedAt$3,
-	exportedFrom: exportedFrom$3,
 	version: version$3
 };
 
