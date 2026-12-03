@@ -1,6 +1,6 @@
 {
   "name": "@rwax/contracts",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "RWA-X smart contract ABI, address and metadata registry — multi-environment, npm-published",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
